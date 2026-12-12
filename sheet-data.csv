@@ -6949,7 +6949,7 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,SOC 5Highway 2000 Hub,SOC 5,Highway 2000 Hub,GMA,SOL,GMA SOL,,49,6,6,7,12,25,9,,49,2,2,2,2,3,2,,8,8,9,14,28,11
 1,SOC 11Bayan-San Pedro Hub,SOC 11,Bayan-San Pedro Hub,GMA,SOL,GMA SOL,,22,3,3,3,6,11,4,,22,2,2,2,2,3,2,,5,5,5,8,14,6
 1,MFM TunasanMFM Tipas,MFM Tunasan,MFM Tipas,MM,NCR,MM,,22,3,3,3,6,11,4,,22,,,,,,,,3,3,3,6,11,4
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,Hermosa HubDinalupihan Hub,Hermosa Hub,Dinalupihan Hub,LUZ,NOL,FAR NOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
