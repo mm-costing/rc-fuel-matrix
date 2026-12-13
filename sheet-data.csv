@@ -890,7 +890,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Itogon-Tuding Hub,Itogon Hub,Itogon-Tuding HubItogon Hub,,15,15,15,15,8,4,3,2,3,3,by land,,,6,YES,0,,15,,,14.51,11.51,3,,
 1,Itogon Hub,Pangasinan DC,Itogon HubPangasinan DC,,101,81,82,101,51,26,15,13,21,17,by land,,,6,YES,0,,82,,,81.46,81.46,0,,
 1,Pangasinan DC,Buguias Hub,Pangasinan DCBuguias Hub,,178,178,164,178,89,45,26,23,36,30,by land,,,12,YES,0,,164,,,165.27,123.77,41.5,,
-1,Bauko Hub,Buguias Hub,Bauko HubBuguias Hub,,33,33,33,33,17,9,5,5,7,6,by land,,,6,YES,0,,33,,,33.12,19.32,13.8,,
+1,Bauko Hub,Buguias Hub,Bauko HubBuguias Hub,,33,33,33,33,17,9,5,5,7,6,by land,,,6,YES,0,,33,,,33.12,19.32,13.8,33.120000000000005,
 1,Buguias Hub,Pangasinan DC,Buguias HubPangasinan DC,,178,178,165,178,89,45,26,23,36,30,by land,,,12,YES,0,,165,,,164.96,145.66,19.3,,
 1,Pangasinan DC,Tagudin Hub,Pangasinan DCTagudin Hub,,0,151,148,151,76,38,22,19,0,0,by land,,,12,YES,0,,148,,,,,,,
 1,Tagudin Hub,Ilocos Sur-Santa Lucia Hub,Tagudin HubIlocos Sur-Santa Lucia Hub,,0,17,17,17,9,5,3,3,0,0,by land,,,6,YES,0,,17,,,,,,,
