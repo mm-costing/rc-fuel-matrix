@@ -6980,10 +6980,10 @@ Count,Trip Code,Origin,Destination,region_pnl,region_gen,region_internal,,KM dis
 1,OP Magallanes Cavite HubSOC 8,OP Magallanes Cavite Hub,SOC 8,GMA,SOL,GMA SOL,,55,7,7,8,14,28,10,,55,2,2,2,2,3,2,,9,9,10,16,31,12
 1,Novaliches HubMFM North Caloocan,Novaliches Hub,MFM North Caloocan,MM,NCR,MM,,2,0,0,0,1,1,0,,2,,,,,,,,0,0,0,1,1,0
 1,Magalang HubMFM Pulilan,Magalang Hub,MFM Pulilan,GMA,NOL,GMA NOL,,46,6,6,7,12,23,8,,46,,,,,,,,6,6,7,12,23,8
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
-,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
+1,SOC 6 ParkingMFM Laguna,SOC 6 Parking,MFM Laguna,GMA,SOL,GMA SOL,,72,9,9,10,18,36,13,,72,2,2,2,2,3,2,,11,11,12,20,39,15
+1,Guiguinto HubMalolos Hub,Guiguinto Hub,Malolos Hub,GMA,NOL,GMA NOL,,6,1,1,1,2,3,1,,6,,,,,,,,1,1,1,2,3,1
+1,Malolos HubSan Rafael Hub,Malolos Hub,San Rafael Hub,GMA,NOL,GMA NOL,,27,3,3,4,7,14,5,,27,,,,,,,,3,3,4,7,14,5
+1,SJDM-Gaya Gaya HubSan Jose Del Monte Hub,SJDM-Gaya Gaya Hub,San Jose Del Monte Hub,GMA,NOL,GMA NOL,,7,1,1,1,2,4,1,,7,,,,,,,,1,1,1,2,4,1
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
 ,,,,,,,,,0,0,0,0,0,0,,,,,,,,,,0,0,0,0,0,0
