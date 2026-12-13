@@ -50,6 +50,10 @@ jobs:
           rows = r.json().get("values", [])
           if len(rows) < 100:
               sys.exit(f"Kaunti lang ang nabasang row ({len(rows)}). Tingnan ang pangalan ng tab.")
+          # Query layout: B = Origin, C = Destination (header sa unang 5 rows)
+          hdr = [(str(r[1]).strip(), str(r[2]).strip()) for r in rows[:5] if len(r) > 2]
+          if ("Origin", "Destination") not in hdr:
+              sys.exit(f"Mali ang layout ng sheet: hindi 'Origin' sa col B at 'Destination' sa col C. Nakita: {hdr}")
 
           with open("sheet-data.csv", "w", newline="", encoding="utf-8") as f:
               w = csv.writer(f)
