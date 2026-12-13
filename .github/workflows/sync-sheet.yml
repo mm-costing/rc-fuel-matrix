@@ -17,8 +17,8 @@ jobs:
       - name: Download sheet using Google service account
         env:
           GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
-          SPREADSHEET_ID: 1HeSn378wgmsfql2xM4RcmX2GYkwl9VWP43BxdBqKU_c
-          SHEET_NAME: drylease_matrix
+          SPREADSHEET_ID: 1lFGUZRHdCWyUD26DqHsd2p_dJg7DaMeOC_UO46oIPh0
+          SHEET_NAME: Query
         run: |
           pip install --quiet google-auth requests
           python - <<'PY'
