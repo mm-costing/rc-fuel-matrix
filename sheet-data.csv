@@ -55,15 +55,15 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Gensan Heights Hub,Gensan Hub,Gensan Heights HubGensan Hub,,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,8,,,,
 1,Gensan Hub,Gensan Heights Hub,Gensan HubGensan Heights Hub,,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,8,,,,
 1,Gensan Heights Hub,Gensan Lagao Hub,Gensan Heights HubGensan Lagao Hub,,0,0,4,4,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
-1,Gensan Lagao Hub,Davao DC,Gensan Lagao HubDavao DC,,0,0,0,141,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,141,,,,
-1,Davao DC,Gensan Lagao Hub,Davao DCGensan Lagao Hub,,0,0,0,141,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
+1,Gensan Lagao Hub,Davao DC,Gensan Lagao HubDavao DC,,0,0,141,141,141,71,36,21,18,0,0,21,18,by land,,,12,YES,0,,141,,,,
+1,Davao DC,Gensan Lagao Hub,Davao DCGensan Lagao Hub,,0,0,141,141,141,71,36,21,18,0,0,21,18,by land,,,12,YES,0,,,,,,
 1,Davao DC,Gensan Heights Hub,Davao DCGensan Heights Hub,,0,0,156,145,156,78,39,23,20,0,0,23,20,by land,,,12,YES,0,,145,,,,
 1,Gensan Heights Hub,Davao DC,Gensan Heights HubDavao DC,,0,0,156,145,156,78,39,23,20,0,0,23,20,by land,,,12,YES,0,,145,,,,
 1,Gensan Lagao Hub,Gensan Hub,Gensan Lagao HubGensan Hub,,0,0,11,11,11,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,11,,,,
 1,Gensan Hub,Gensan Lagao Hub,Gensan HubGensan Lagao Hub,,0,0,11,11,11,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,,,,,
 1,Gensan Hub,Polomolok Hub,Gensan HubPolomolok Hub,,0,0,18,35,18,9,5,3,3,0,0,3,3,by land,,,6,YES,0,,35,,,,
-1,Gensan Hub,Davao DC,Gensan HubDavao DC,,0,0,0,156,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,156,,,,
-1,Davao DC,Gensan Hub,Davao DCGensan Hub,,0,0,0,156,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
+1,Gensan Hub,Davao DC,Gensan HubDavao DC,,0,0,156,156,156,78,39,23,20,0,0,23,20,by land,,,12,YES,0,,156,,,,
+1,Davao DC,Gensan Hub,Davao DCGensan Hub,,0,0,156,156,156,78,39,23,20,0,0,23,20,by land,,,12,YES,0,,,,,,
 1,Gensan Heights Hub,Polomolok Hub,Gensan Heights HubPolomolok Hub,,0,0,20,36,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,36,,,,
 1,Polomolok Hub,Gensan Heights Hub,Polomolok HubGensan Heights Hub,,0,0,20,36,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,,,,,
 1,Gensan Lagao Hub,Alabel Hub,Gensan Lagao HubAlabel Hub,,0,0,14,14,14,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
@@ -76,10 +76,10 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Gensan Heights Hub,Gensan DC,Gensan Heights HubGensan DC,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,Gensan DC,Tacurong Hub,Gensan DCTacurong Hub,,90,0,90,90,90,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,90,,,90.4,90.4
 1,Tacurong Hub,Gensan DC,Tacurong HubGensan DC,,90,0,90,90,90,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,90,,,90.5,90.5
-1,Gensan DC,Alabel Hub,Gensan DCAlabel Hub,,0,0,0,20,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,20,,,,
-1,Alabel Hub,Gensan DC,Alabel HubGensan DC,,0,0,0,20,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,20,,,,
-1,Gensan DC,Gensan Lagao Hub,Gensan DCGensan Lagao Hub,,0,0,0,10,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,10,,,,
-1,Gensan Lagao Hub,Gensan DC,Gensan Lagao HubGensan DC,,0,0,0,10,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,10,,,,
+1,Gensan DC,Alabel Hub,Gensan DCAlabel Hub,,0,0,20,20,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,20,,,,
+1,Alabel Hub,Gensan DC,Alabel HubGensan DC,,0,0,20,20,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,20,,,,
+1,Gensan DC,Gensan Lagao Hub,Gensan DCGensan Lagao Hub,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
+1,Gensan Lagao Hub,Gensan DC,Gensan Lagao HubGensan DC,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
 1,Gensan DC,Kabacan Hub,Gensan DCKabacan Hub,,159,4.4,159,0,163.4,82,41,23,20,1,1,24,21,by land,,,12,NO,4.400000000000006,,152,,,150.18,145.78
 1,Kabacan Hub,Gensan DC,Kabacan HubGensan DC,,0,0,159,152,159,80,40,23,20,0,0,23,20,by land,,,12,NO,4.400000000000006,,152,,,,
 1,Gensan DC,Isulan Hub,Gensan DCIsulan Hub,,99,4.1,99,99,103.1,52,26,15,13,1,1,16,14,by land,,,6,NO,1.1000000000000085,,99,,,103.72,99.62
@@ -96,23 +96,23 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Midsayap Hub,Gensan DC,Midsayap HubGensan DC,,0,0,203,156,203,102,51,29,26,0,0,29,26,by land,,,12,YES,0,,156,,,,
 1,Gensan DC,Parang Maguindanao Hub,Gensan DCParang Maguindanao Hub,,204,4.1,204,203,208.1,105,53,30,26,1,1,31,27,by land,,,12,NO,1.0999999999999943,,203,,,207.73,203.63
 1,Parang Maguindanao Hub,Gensan DC,Parang Maguindanao HubGensan DC,,204,5.2,204,203,209.2,105,53,30,26,2,1,32,27,by land,,,12,NO,1.0999999999999943,,203,,,207.73,202.53
-1,Gensan DC,Cotabato Hub,Gensan DCCotabato Hub,,185,4.1,0,185,4.1,3,2,0,0,1,1,1,1,by land,,,6,NO,1.1000000000000005,,185,,,190.04,185.94
-1,Cotabato Hub,Gensan DC,Cotabato HubGensan DC,,185,5.2,0,185,5.2,3,2,0,0,2,1,2,1,by land,,,6,NO,1.1000000000000005,,185,,,190.04,184.84
-1,Gensan DC,Kidapawan Hub,Gensan DCKidapawan Hub,,152,2.7,0,149,2.7,2,1,0,0,1,1,1,1,by land,,,6,NO,5.1,,149,,,155.89,153.19
-1,Kidapawan Hub,Gensan DC,Kidapawan HubGensan DC,,152,7.8,0,149,7.8,4,2,0,0,2,2,2,2,by land,,,6,NO,5.1,,149,,,155.62,147.82
+1,Gensan DC,Cotabato Hub,Gensan DCCotabato Hub,,185,4.1,185,185,189.1,95,48,27,24,1,1,28,25,by land,,,12,NO,1.0999999999999943,,185,,,190.04,185.94
+1,Cotabato Hub,Gensan DC,Cotabato HubGensan DC,,185,5.2,185,185,190.2,96,48,27,24,2,1,29,25,by land,,,12,NO,1.0999999999999943,,185,,,190.04,184.84
+1,Gensan DC,Kidapawan Hub,Gensan DCKidapawan Hub,,152,2.7,149,149,151.7,76,38,22,19,1,1,23,20,by land,,,12,NO,5.100000000000023,,149,,,155.89,153.19
+1,Kidapawan Hub,Gensan DC,Kidapawan HubGensan DC,,152,7.8,149,149,156.8,79,40,22,19,2,2,24,21,by land,,,12,NO,5.100000000000023,,149,,,155.62,147.82
 1,Gensan DC,Arellano Hub,Gensan DCArellano Hub,,57,0,57,57,57,29,15,9,8,0,0,9,8,by land,,,6,YES,0,,57,,,57.3,57.3
 1,Gensan Hub,Isulan Hub,Gensan HubIsulan Hub,,0,0,100,100,100,50,25,15,13,0,0,15,13,by land,,,6,YES,0,,100,,,,
 1,Isulan Hub,Gensan Hub,Isulan HubGensan Hub,,0,0,100,101,100,50,25,15,13,0,0,15,13,by land,,,6,YES,0,,101,,,,
 1,Midsayap Poblacion Hub,Gensan DC,Midsayap Poblacion HubGensan DC,,174,5.6,174,156,179.6,90,45,25,22,2,1,27,23,by land,,,12,NO,1.1999999999999886,,156,,,193.79,188.19
 1,Gensan DC,Midsayap Poblacion Hub,Gensan DCMidsayap Poblacion Hub,,174,4.4,174,156,178.4,90,45,25,22,1,1,26,23,by land,,,12,NO,1.1999999999999886,,156,,,193.84,189.44
-1,Parang Maguindanao Hub,Midsayap Poblacion Hub,Parang Maguindanao HubMidsayap Poblacion Hub,,0,0,0,45,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,45,,,,
-1,Midsayap Poblacion Hub,Parang Maguindanao Hub,Midsayap Poblacion HubParang Maguindanao Hub,,0,0,0,45,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,45,,,,
-1,Cotabato Heights Hub,Gensan DC,Cotabato Heights HubGensan DC,,185,5.2,0,184,5.2,3,2,0,0,2,1,2,1,by land,,,6,NO,1.1000000000000005,,184,,,189.08,183.88
-1,Gensan DC,Cotabato Heights Hub,Gensan DCCotabato Heights Hub,,185,4.1,0,184,4.1,3,2,0,0,1,1,1,1,by land,,,6,NO,1.1000000000000005,,184,,,189.08,184.98
-1,Gensan Tambler Hub,Alabel Hub,Gensan Tambler HubAlabel Hub,,0,0,0,25,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,25,,,,
-1,Alabel Hub,GenSan Tambler Hub,Alabel HubGenSan Tambler Hub,,0,0,0,25,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,25,,,,
-1,Gensan Lagao Hub,Polomolok Hub,Gensan Lagao HubPolomolok Hub,,0,0,0,27,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,27,,,,
-1,Polomolok Hub,Gensan Lagao Hub,Polomolok HubGensan Lagao Hub,,0,0,0,27,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,27,,,,
+1,Parang Maguindanao Hub,Midsayap Poblacion Hub,Parang Maguindanao HubMidsayap Poblacion Hub,,0,0,45,45,45,23,12,7,6,0,0,7,6,by land,,,6,YES,0,,45,,,,
+1,Midsayap Poblacion Hub,Parang Maguindanao Hub,Midsayap Poblacion HubParang Maguindanao Hub,,0,0,45,45,45,23,12,7,6,0,0,7,6,by land,,,6,YES,0,,45,,,,
+1,Cotabato Heights Hub,Gensan DC,Cotabato Heights HubGensan DC,,185,5.2,184,184,189.2,95,48,27,23,2,1,29,24,by land,,,12,NO,1.0999999999999943,,184,,,189.08,183.88
+1,Gensan DC,Cotabato Heights Hub,Gensan DCCotabato Heights Hub,,185,4.1,184,184,188.1,95,48,27,23,1,1,28,24,by land,,,12,NO,1.0999999999999943,,184,,,189.08,184.98
+1,Gensan Tambler Hub,Alabel Hub,Gensan Tambler HubAlabel Hub,,0,0,25,25,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,25,,,,
+1,Alabel Hub,GenSan Tambler Hub,Alabel HubGenSan Tambler Hub,,0,0,25,25,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,25,,,,
+1,Gensan Lagao Hub,Polomolok Hub,Gensan Lagao HubPolomolok Hub,,0,0,27,27,27,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,27,,,,
+1,Polomolok Hub,Gensan Lagao Hub,Polomolok HubGensan Lagao Hub,,0,0,27,27,27,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,27,,,,
 1,Bacolod DC,Bacolod Hub,Bacolod DCBacolod Hub,,0,0,4,1,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,1,,,,
 1,Bacolod Hub,Bacolod DC,Bacolod HubBacolod DC,,0,0,4,1,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,1,,,,
 1,Bacolod DC,Alijis BLD Hub,Bacolod DCAlijis BLD Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
@@ -123,8 +123,8 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Granada Hub,Bacolod DC,Granada HubBacolod DC,,0,0,11,11,11,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,11,,,,
 1,Bacolod DC,Pahanocoy Hub,Bacolod DCPahanocoy Hub,,0,0,8,7,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,Pahanocoy Hub,Bacolod DC,Pahanocoy HubBacolod DC,,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,8,,,,
-1,Bacolod DC,Banago Hub,Bacolod DCBanago Hub,,0,0,0,6,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,6,,,,
-1,Banago Hub,Bacolod DC,Banago HubBacolod DC,,0,0,0,6,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,6,,,,
+1,Bacolod DC,Banago Hub,Bacolod DCBanago Hub,,0,0,6,6,6,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,6,,,,
+1,Banago Hub,Bacolod DC,Banago HubBacolod DC,,0,0,6,6,6,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,6,,,,
 1,Bacolod Hub,Banago Hub,Bacolod HubBanago Hub,,0,0,5,4,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
 1,Banago Hub,Bacolod Hub,Banago HubBacolod Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
 1,Alijis BLD Hub,Pahanocoy Hub,Alijis BLD HubPahanocoy Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
@@ -143,10 +143,10 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Talisay Hub,Banago Hub,Talisay HubBanago Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
 1,Bacolod DC,Cadiz Hub,Bacolod DCCadiz Hub,,0,0,63,62,63,32,16,9,8,0,0,9,8,by land,,,6,YES,0,,62,,,,
 1,Cadiz Hub,Sagay Hub,Cadiz HubSagay Hub,,0,0,19,19,19,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,19,,,,
-1,Sagay Hub,Escalante Hub,Sagay HubEscalante Hub,,0,0,0,14,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,14,,,,
+1,Sagay Hub,Escalante Hub,Sagay HubEscalante Hub,,0,0,14,14,14,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
 1,Escalante Hub,San Carlos Hub,Escalante HubSan Carlos Hub,,0,0,51,50,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,50,,,,
 1,San Carlos Hub,Escalante Hub,San Carlos HubEscalante Hub,,0,0,51,50,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,50,,,,
-1,Escalante Hub,Sagay Hub,Escalante HubSagay Hub,,0,0,0,14,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,14,,,,
+1,Escalante Hub,Sagay Hub,Escalante HubSagay Hub,,0,0,14,14,14,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
 1,Sagay Hub,Cadiz Hub,Sagay HubCadiz Hub,,0,0,19,19,19,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,19,,,,
 1,Cadiz Hub,Bacolod DC,Cadiz HubBacolod DC,,0,0,63,62,63,32,16,9,8,0,0,9,8,by land,,,6,YES,0,,62,,,,
 1,Bacolod DC,Bago Hub,Bacolod DCBago Hub,,0,0,22,21,22,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,21,,,,
@@ -157,7 +157,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Bago Hub,Bacolod DC,Bago HubBacolod DC,,0,0,22,22,22,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,22,,,,
 1,Bacolod DC,Hinigaran Hub,Bacolod DCHinigaran Hub,,0,0,51,51,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,51,,,,
 1,Hinigaran Hub,Binalbagan Hub,Hinigaran HubBinalbagan Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
-1,Binalbagan Hub,Himamaylan Hub,Binalbagan HubHimamaylan Hub,,0,0,0,38,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,38,,,,
+1,Binalbagan Hub,Himamaylan Hub,Binalbagan HubHimamaylan Hub,,0,0,38,38,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,38,,,,
 1,Himamaylan Hub,Kabankalan Hub,Himamaylan HubKabankalan Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
 1,Kabankalan Hub,Cauayan-Negros Hub,Kabankalan HubCauayan-Negros Hub,,0,0,23,0,23,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,0,,,,
 1,Cauayan-Negros Hub,Sipalay Hub,Cauayan-Negros HubSipalay Hub,,57,1.8,57,80,58.8,30,15,9,8,1,1,10,9,by land,,,6,NO,1.7999999999999972,,80,,,57.06,55.26
@@ -168,7 +168,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Sipalay Hub,Cauayan-Negros Hub,Sipalay HubCauayan-Negros Hub,,57,0,57,80,57,29,15,9,8,0,0,9,8,by land,,,6,NO,1.7999999999999972,,80,,,57.06,57.06
 1,Cauayan-Negros Hub,Kabankalan Hub,Cauayan-Negros HubKabankalan Hub,,0,0,23,0,23,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,0,,,,
 1,Kabankalan Hub,Himamaylan Hub,Kabankalan HubHimamaylan Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
-1,Himamaylan Hub,Binalbagan Hub,Himamaylan HubBinalbagan Hub,,0,0,0,38,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,38,,,,
+1,Himamaylan Hub,Binalbagan Hub,Himamaylan HubBinalbagan Hub,,0,0,38,38,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,38,,,,
 1,Binalbagan Hub,Hinigaran Hub,Binalbagan HubHinigaran Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
 1,Hinigaran Hub,Bacolod DC,Hinigaran HubBacolod DC,,0,0,51,51,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,51,,,,
 1,Bacolod DC,Bais Hub,Bacolod DCBais Hub,,169,5.8,169,169,174.8,88,44,25,22,2,1,27,23,by land,,,12,NO,3,,169,,,177.34,171.54
@@ -183,14 +183,14 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Sibulan Hub,Tanjay Hub,Sibulan HubTanjay Hub,,0,0,41,41,41,21,11,6,6,0,0,6,6,by land,,,6,YES,0,,41,,,,
 1,Tanjay Hub,Bais Hub,Tanjay HubBais Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,15,,,,
 1,Bais Hub,Bacolod DC,Bais HubBacolod DC,,169,8.8,169,169,177.8,89,45,25,22,2,2,27,24,by land,,,12,NO,3,,169,,,169.16,160.36
-1,Bacolod DC,Siquijor Hub,Bacolod DCSiquijor Hub,,241,5.8,0,241,5.8,3,2,0,0,2,1,2,1,by land,,,6,NO,2.7,,241,,,264.92,259.12
-1,Siquijor Hub,Bacolod DC,Siquijor HubBacolod DC,,241,8.5,0,241,8.5,5,3,0,0,2,2,2,2,by land,,,6,NO,2.7,,241,,,256.18,247.68
-1,Bacolod DC,Santa Catalina Hub,Bacolod DCSanta Catalina Hub,,0,0,0,187,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,187,,,,
-1,Santa Catalina Hub,Bacolod DC,Santa Catalina HubBacolod DC,,0,0,0,187,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,187,,,,
+1,Bacolod DC,Siquijor Hub,Bacolod DCSiquijor Hub,,241,5.8,241,241,246.8,124,62,35,31,2,1,37,32,by land,,,12,NO,2.6999999999999886,,241,,,264.92,259.12
+1,Siquijor Hub,Bacolod DC,Siquijor HubBacolod DC,,241,8.5,241,241,249.5,125,63,35,31,2,2,37,33,by land,,,12,NO,2.6999999999999886,,241,,,256.18,247.68
+1,Bacolod DC,Santa Catalina Hub,Bacolod DCSanta Catalina Hub,,0,0,187,187,187,94,47,27,24,0,0,27,24,by land,,,12,YES,0,,187,,,,
+1,Santa Catalina Hub,Bacolod DC,Santa Catalina HubBacolod DC,,0,0,187,187,187,94,47,27,24,0,0,27,24,by land,,,12,YES,0,,187,,,,
 1,Bacolod DC,Dumaguete Hub,Bacolod DCDumaguete Hub,,218,5.8,218,218,223.8,112,56,32,28,2,1,34,29,by land,,,12,NO,2.6999999999999886,,218,,,224.38,218.58
 1,Dumaguete Hub,Bacolod DC,Dumaguete HubBacolod DC,,218,8.5,218,219,226.5,114,57,32,28,2,2,34,30,by land,,,12,NO,2.6999999999999886,,219,,,216.78,208.28
-1,Bacolod DC,Kabankalan Hub,Bacolod DCKabankalan Hub,,0,0,0,89,0,0,0,0,0,0,0,0,0,by land,,,6,NO,89,,89,,,,
-1,Kabankalan Hub,Bacolod DC,Kabankalan HubBacolod DC,,0,0,89,89,89,45,23,13,12,0,0,13,12,by land,,,6,NO,89,,89,,,,
+1,Bacolod DC,Kabankalan Hub,Bacolod DCKabankalan Hub,,0,0,89,89,89,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,89,,,,
+1,Kabankalan Hub,Bacolod DC,Kabankalan HubBacolod DC,,0,0,89,89,89,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,89,,,,
 1,Bacolod DC,La Carlota Hub,Bacolod DCLa Carlota Hub,,0,0,35,35,35,18,9,5,5,0,0,5,5,by land,,,6,YES,0,,35,,,,
 1,La Carlota Hub,Bacolod DC,La Carlota HubBacolod DC,,0,0,35,36,35,18,9,5,5,0,0,5,5,by land,,,6,YES,0,,36,,,,
 1,Bacolod DC,La Castellana Hub,Bacolod DCLa Castellana Hub,,0,0,62,62,62,31,16,9,8,0,0,9,8,by land,,,6,YES,0,,62,,,,
@@ -205,8 +205,8 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Silay Hub,Bacolod DC,Silay HubBacolod DC,,0,0,17,17,17,9,5,3,3,0,0,3,3,by land,,,6,YES,0,,17,,,,
 1,Bacolod DC,Escalante Hub,Bacolod DCEscalante Hub,,91,0,91,91,91,46,23,13,12,0,0,13,12,by land,,,6,YES,0,,91,,,91.6,91.6
 1,Escalante Hub,Bacolod DC,Escalante HubBacolod DC,,91,0,91,91,91,46,23,13,12,0,0,13,12,by land,,,6,YES,0,,91,,,91.6,91.6
-1,Tanjay Hub,Siquijor Hub,Tanjay HubSiquijor Hub,,0,0,0,72,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,72,,,,
-1,Siquijor Hub,Tanjay Hub,Siquijor HubTanjay Hub,,0,0,0,72,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,72,,,,
+1,Tanjay Hub,Siquijor Hub,Tanjay HubSiquijor Hub,,0,0,72,72,72,36,18,11,9,0,0,11,9,by land,,,6,YES,0,,72,,,,
+1,Siquijor Hub,Tanjay Hub,Siquijor HubTanjay Hub,,0,0,72,72,72,36,18,11,9,0,0,11,9,by land,,,6,YES,0,,72,,,,
 1,Bacolod DC,Victorias City Hub,Bacolod DCVictorias City Hub,,0,0,38,17,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,17,,,,
 1,Victorias City Hub,Cadiz Hub,Victorias City HubCadiz Hub,,0,0,50,49,50,25,13,8,7,0,0,8,7,by land,,,6,YES,0,,49,,,,
 1,Cadiz Hub,Victorias City Hub,Cadiz HubVictorias City Hub,,0,0,50,49,50,25,13,8,7,0,0,8,7,by land,,,6,YES,0,,49,,,,
@@ -219,39 +219,39 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Bago Hub,Alijis BLD Hub,Bago HubAlijis BLD Hub,,0,0,19,19,19,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,19,,,,
 1,Cadiz Hub,Escalante Hub,Cadiz HubEscalante Hub,,0,0,32,32,32,16,8,5,4,0,0,5,4,by land,,,6,YES,0,,32,,,,
 1,Escalante Hub,Cadiz Hub,Escalante HubCadiz Hub,,0,0,32,32,32,16,8,5,4,0,0,5,4,by land,,,6,YES,0,,32,,,,
-1,Bacolod DC,Cauayan-Negros Hub,Bacolod DCCauayan-Negros Hub,,117,0,0,89,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,89,,,109.7,109.7
-1,Cauayan-Negros Hub,Bacolod DC,Cauayan-Negros HubBacolod DC,,117,0,0,89,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,89,,,109.7,109.7
-1,Hinigaran Hub,Himamaylan Hub,Hinigaran HubHimamaylan Hub,,0,0,0,38,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,38,,,,
-1,Himamaylan Hub,Hinigaran Hub,Himamaylan HubHinigaran Hub,,0,0,0,38,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,38,,,,
+1,Bacolod DC,Cauayan-Negros Hub,Bacolod DCCauayan-Negros Hub,,117,0,89,89,89,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,89,,,109.7,109.7
+1,Cauayan-Negros Hub,Bacolod DC,Cauayan-Negros HubBacolod DC,,117,0,89,89,89,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,89,,,109.7,109.7
+1,Hinigaran Hub,Himamaylan Hub,Hinigaran HubHimamaylan Hub,,0,0,38,38,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,38,,,,
+1,Himamaylan Hub,Hinigaran Hub,Himamaylan HubHinigaran Hub,,0,0,38,38,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,38,,,,
 1,Bacolod Hub,Iloilo DC,Bacolod HubIloilo DC,,0,0,107,107,107,54,27,16,14,0,0,16,14,by sea,,,6,YES,0,,107,,,,
 1,Iloilo DC,Bacolod Hub,Iloilo DCBacolod Hub,,0,0,107,57,107,54,27,16,14,0,0,16,14,by sea,,,6,YES,0,,57,,,,
 1,Bacolod DC,Taclobo-DGT Hub,Bacolod DCTaclobo-DGT Hub,,0,0,216,216,216,108,54,31,27,0,0,31,27,by land,,,12,YES,0,,215,,,,
 1,Taclobo-DGT Hub,Bacolod DC,Taclobo-DGT HubBacolod DC,,0,0,216,216,216,108,54,31,27,0,0,31,27,by land,,,12,YES,0,,215,,,,
 1,Bacolod DC,Mandaue DC,Bacolod DCMandaue DC,,0,0,177,196,177,89,45,26,23,0,0,26,23,by sea,,,12,YES,0,,196,,,,
 1,Mandaue DC,Bacolod DC,Mandaue DCBacolod DC,,0,0,177,180,177,89,45,26,23,0,0,26,23,by sea,,,12,YES,0,,180,,,,
-1,Bacolod DC,Tanjay Hub,Bacolod DCTanjay Hub,,170,4.2,0,170,4.2,3,2,0,0,1,1,1,1,by land,,,6,NO,4.6000000000000005,,170,,,169.29,165.09
-1,Tanjay Hub,Bacolod DC,Tanjay HubBacolod DC,,170,8.8,0,170,8.8,5,3,0,0,2,2,2,2,by land,,,6,NO,4.6000000000000005,,170,,,169.31,160.51
-1,Bacolod DC,Himamaylan Hub,Bacolod DCHimamaylan Hub,,0,0,0,89,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,89,,,,
-1,Himamaylan Hub,Bacolod DC,Himamaylan HubBacolod DC,,0,0,0,89,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,89,,,,
+1,Bacolod DC,Tanjay Hub,Bacolod DCTanjay Hub,,170,4.2,170,170,174.2,88,44,25,22,1,1,26,23,by land,,,12,NO,4.600000000000023,,170,,,169.29,165.09
+1,Tanjay Hub,Bacolod DC,Tanjay HubBacolod DC,,170,8.8,170,170,178.8,90,45,25,22,2,2,27,24,by land,,,12,NO,4.600000000000023,,170,,,169.31,160.51
+1,Bacolod DC,Himamaylan Hub,Bacolod DCHimamaylan Hub,,0,0,89,89,89,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,89,,,,
+1,Himamaylan Hub,Bacolod DC,Himamaylan HubBacolod DC,,0,0,89,89,89,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,89,,,,
 1,Bacolod DC,Binalbagan Hub,Bacolod DCBinalbagan Hub,,0,0,51,51,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,51,,,,
 1,Hinigaran Hub,Kabankalan Hub,Hinigaran HubKabankalan Hub,,0,0,37,37,37,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,37,,,,
 1,Kabankalan Hub,Hinigaran Hub,Kabankalan HubHinigaran Hub,,0,0,37,37,37,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,37,,,,
 1,Bacolod Hub,Villamonte Hub,Bacolod HubVillamonte Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
 1,Villamonte Hub,Bacolod Hub,Villamonte HubBacolod Hub,,0,0,5,4,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
 1,Calbayog DC,Calbayog Hub,Calbayog DCCalbayog Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
-1,Calbayog Hub,Allen Northern Samar Hub,Calbayog HubAllen Northern Samar Hub,,0,0,0,75,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,75,,,,
-1,Allen Northern Samar Hub,Calbayog Hub,Allen Northern Samar HubCalbayog Hub,,0,0,0,75,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,75,,,,
+1,Calbayog Hub,Allen Northern Samar Hub,Calbayog HubAllen Northern Samar Hub,,0,0,75,75,75,38,19,11,10,0,0,11,10,by land,,,6,YES,0,,75,,,,
+1,Allen Northern Samar Hub,Calbayog Hub,Allen Northern Samar HubCalbayog Hub,,0,0,75,75,75,38,19,11,10,0,0,11,10,by land,,,6,YES,0,,75,,,,
 1,Calbayog Hub,Calbayog DC,Calbayog HubCalbayog DC,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
 1,Calbayog DC,Catarman Hub,Calbayog DCCatarman Hub,,77,0,77,77,77,39,20,11,10,0,0,11,10,by land,,,6,NO,1.4000000000000057,,77,,,77.51,77.51
 1,Catarman Hub,Pambujan Hub,Catarman HubPambujan Hub,,0,0,36,36,36,18,9,6,5,0,0,6,5,by land,,,6,YES,0,,36,,,,
 1,Pambujan Hub,Catarman Hub,Pambujan HubCatarman Hub,,0,0,36,36,36,18,9,6,5,0,0,6,5,by land,,,6,YES,0,,36,,,,
 1,Catarman Hub,Calbayog DC,Catarman HubCalbayog DC,,77,1.4,77,76,78.4,40,20,11,10,1,1,12,11,by land,,,6,NO,1.4000000000000057,,76,,,77.15,75.75
-1,Calbayog DC,Catbalogan Hub,Calbayog DCCatbalogan Hub,,68,2.7,0,68,2.7,2,1,0,0,1,1,1,1,by land,,,6,NO,2.7,,68,,,68.63,65.93
-1,Catbalogan Hub,Catbalogan South Hub,Catbalogan HubCatbalogan South Hub,,0,0,0,4,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,4,,,,
-1,Catbalogan South Hub,Catbalogan Hub,Catbalogan South HubCatbalogan Hub,,0,0,0,4,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,4,,,,
-1,Catbalogan Hub,Calbayog DC,Catbalogan HubCalbayog DC,,68,0,0,68,0,0,0,0,0,0,0,0,0,by land,,,6,NO,2.7,,68,,,68.63,68.63
-1,Calbayog DC,Dolores Hub,Calbayog DCDolores Hub,,174,12.1,0,172,12.1,7,4,0,0,3,3,3,3,by land,,,6,NO,6.199999999999999,,172,,,173.16,161.06
-1,Dolores Hub,Calbayog DC,Dolores HubCalbayog DC,,174,5.9,0,172,5.9,3,2,0,0,2,1,2,1,by land,,,6,NO,6.199999999999999,,172,,,173.16,167.26
+1,Calbayog DC,Catbalogan Hub,Calbayog DCCatbalogan Hub,,68,2.7,68,68,70.7,36,18,10,9,1,1,11,10,by land,,,6,NO,2.700000000000003,,68,,,68.63,65.93
+1,Catbalogan Hub,Catbalogan South Hub,Catbalogan HubCatbalogan South Hub,,0,0,4,4,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
+1,Catbalogan South Hub,Catbalogan Hub,Catbalogan South HubCatbalogan Hub,,0,0,4,4,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
+1,Catbalogan Hub,Calbayog DC,Catbalogan HubCalbayog DC,,68,0,68,68,68,34,17,10,9,0,0,10,9,by land,,,6,NO,2.700000000000003,,68,,,68.63,68.63
+1,Calbayog DC,Dolores Hub,Calbayog DCDolores Hub,,174,12.1,172,172,184.1,93,47,25,22,3,3,28,25,by land,,,12,NO,6.199999999999989,,172,,,173.16,161.06
+1,Dolores Hub,Calbayog DC,Dolores HubCalbayog DC,,174,5.9,172,172,177.9,89,45,25,22,2,1,27,23,by land,,,12,NO,6.199999999999989,,172,,,173.16,167.26
 1,CDO DC,Malaybalay Hub,CDO DCMalaybalay Hub,,99,12.6,99,99,111.6,56,28,15,13,3,3,18,16,by land,,,6,NO,8.199999999999989,,99,,,99.19,86.59
 1,Malaybalay Hub,Valencia Hub,Malaybalay HubValencia Hub,,23,0,23,23,23,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,23,,,23.4,23.4
 1,Valencia Hub,Maramag Hub,Valencia HubMaramag Hub,,29,2.8,29,29,31.8,16,8,5,4,1,1,6,5,by land,,,6,NO,1.8000000000000007,,29,,,30.05,27.25
@@ -264,8 +264,8 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Maramag Hub,CDO DC,Maramag HubCDO DC,,150,17.8,135,133,152.8,77,39,20,17,4,3,24,20,by land,,,12,NO,1.0999999999999943,,133,,,135.44,117.64
 1,CDO DC,Agusan Hub,CDO DCAgusan Hub,,0,0,15,15,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
 1,Agusan Hub,Tagoloan Hub,Agusan HubTagoloan Hub,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
-1,Tagoloan Hub,Jasaan Hub,Tagoloan HubJasaan Hub,,0,0,0,17,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,17,,,,
-1,Jasaan Hub,Tagoloan Hub,Jasaan HubTagoloan Hub,,0,0,0,17,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,17,,,,
+1,Tagoloan Hub,Jasaan Hub,Tagoloan HubJasaan Hub,,0,0,17,17,17,9,5,3,3,0,0,3,3,by land,,,6,YES,0,,17,,,,
+1,Jasaan Hub,Tagoloan Hub,Jasaan HubTagoloan Hub,,0,0,17,17,17,9,5,3,3,0,0,3,3,by land,,,6,YES,0,,17,,,,
 1,Tagoloan Hub,Agusan Hub,Tagoloan HubAgusan Hub,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
 1,Agusan Hub,CDO DC,Agusan HubCDO DC,,0,0,15,14,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
 1,CDO DC,Tagoloan Hub,CDO DCTagoloan Hub,,0,0,23,20,23,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,20,,,,
@@ -273,34 +273,34 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,CDO DC,CDO DIVISORIA Hub,CDO DCCDO DIVISORIA Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,CDO DIVISORIA Hub,CDO DC,CDO DIVISORIA HubCDO DC,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,CDO DC,CDO Puntod Hub,CDO DCCDO Puntod Hub,,0,0,4,4,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
-1,CDO Puntod Hub,CDO Gusa Hub,CDO Puntod HubCDO Gusa Hub,,0,0,0,4,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,4,,,,
-1,CDO Gusa Hub,CDO Puntod Hub,CDO Gusa HubCDO Puntod Hub,,0,0,0,4,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,4,,,,
+1,CDO Puntod Hub,CDO Gusa Hub,CDO Puntod HubCDO Gusa Hub,,0,0,4,4,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
+1,CDO Gusa Hub,CDO Puntod Hub,CDO Gusa HubCDO Puntod Hub,,0,0,4,4,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
 1,CDO Puntod Hub,CDO DC,CDO Puntod HubCDO DC,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,CDO DC,CDO Hub,CDO DCCDO Hub,,0,0,9,0,9,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,0,,,,
 1,CDO Hub,CDO DC,CDO HubCDO DC,,0,0,9,0,9,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,0,,,,
 1,CDO DC,CDO Kauswagan Hub,CDO DCCDO Kauswagan Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,CDO Kauswagan Hub,CDO Carmen Hub,CDO Kauswagan HubCDO Carmen Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
-1,CDO Carmen Hub,CDO Canitoan Hub,CDO Carmen HubCDO Canitoan Hub,,0,0,0,5,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,5,,,,
+1,CDO Carmen Hub,CDO Canitoan Hub,CDO Carmen HubCDO Canitoan Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
 1,CDO Canitoan Hub,CDO Hub,CDO Canitoan HubCDO Hub,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,CDO Hub,CDO Canitoan Hub,CDO HubCDO Canitoan Hub,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
-1,CDO Canitoan Hub,CDO Carmen Hub,CDO Canitoan HubCDO Carmen Hub,,0,0,0,5,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,5,,,,
+1,CDO Canitoan Hub,CDO Carmen Hub,CDO Canitoan HubCDO Carmen Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
 1,CDO Carmen Hub,CDO Kauswagan Hub,CDO Carmen HubCDO Kauswagan Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,CDO Kauswagan Hub,CDO DC,CDO Kauswagan HubCDO DC,,0,0,4,2,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,CDO DC,CDO Carmen Hub,CDO DCCDO Carmen Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,CDO Carmen Hub,CDO Hub,CDO Carmen HubCDO Hub,,0,0,4,2,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,CDO Hub,CDO Carmen Hub,CDO HubCDO Carmen Hub,,0,0,4,2,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,,,,,
-1,CDO DC,CDO Canitoan Hub,CDO DCCDO Canitoan Hub,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,NO,7,,7,,,,
-1,CDO Canitoan Hub,CDO DC,CDO Canitoan HubCDO DC,,0,0,0,7,0,0,0,0,0,0,0,0,0,by land,,,6,NO,7,,7,,,,
+1,CDO DC,CDO Canitoan Hub,CDO DCCDO Canitoan Hub,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
+1,CDO Canitoan Hub,CDO DC,CDO Canitoan HubCDO DC,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,CDO Kauswagan Hub,CDO Puntod Hub,CDO Kauswagan HubCDO Puntod Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,CDO Puntod Hub,CDO Kauswagan Hub,CDO Puntod HubCDO Kauswagan Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,,,,,
 1,CDO Puntod Hub,Agusan Hub,CDO Puntod HubAgusan Hub,,0,0,12,12,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,12,,,,
 1,Agusan Hub,CDO Puntod Hub,Agusan HubCDO Puntod Hub,,0,0,12,12,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,,,,,
 1,CDO DC,CDO Gusa Hub,CDO DCCDO Gusa Hub,,0,0,9,6,9,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,6,,,,
-1,CDO Gusa Hub,CDO Macasandig Hub,CDO Gusa HubCDO Macasandig Hub,,0,0,0,7,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,7,,,,
-1,CDO Macasandig Hub,CDO Gusa Hub,CDO Macasandig HubCDO Gusa Hub,,0,0,0,7,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
-1,CDO Macasandig Hub,CDO DC,CDO Macasandig HubCDO DC,,0,0,0,7,0,0,0,0,0,0,0,0,0,by land,,,6,NO,7,,7,,,,
-1,CDO Divisoria Hub,Jasaan Hub,CDO Divisoria HubJasaan Hub,,0,0,0,33,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,33,,,,
-1,Jasaan Hub,CDO Divisoria Hub,Jasaan HubCDO Divisoria Hub,,0,0,0,33,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
+1,CDO Gusa Hub,CDO Macasandig Hub,CDO Gusa HubCDO Macasandig Hub,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
+1,CDO Macasandig Hub,CDO Gusa Hub,CDO Macasandig HubCDO Gusa Hub,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,,,,,
+1,CDO Macasandig Hub,CDO DC,CDO Macasandig HubCDO DC,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
+1,CDO Divisoria Hub,Jasaan Hub,CDO Divisoria HubJasaan Hub,,0,0,33,33,33,17,9,5,5,0,0,5,5,by land,,,6,YES,0,,33,,,,
+1,Jasaan Hub,CDO Divisoria Hub,Jasaan HubCDO Divisoria Hub,,0,0,33,33,33,17,9,5,5,0,0,5,5,by land,,,6,YES,0,,,,,,
 1,Jasaan Hub,CDO DC,Jasaan HubCDO DC,,0,0,34,34,34,17,9,5,5,0,0,5,5,by land,,,6,YES,0,,34,,,,
 1,CDO DC,El Salvador Hub,CDO DCEl Salvador Hub,,0,0,22,13,22,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,13,,,,
 1,El Salvador Hub,CDO DC,El Salvador HubCDO DC,,0,0,22,13,22,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,13,,,,
@@ -309,11 +309,11 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Surigao DC,CDO DC,Surigao DCCDO DC,,296,25.3,296,295,321.3,161,81,43,37,6,5,49,42,by land,,,12,NO,3.6000000000000227,,295,,,294.84,269.54
 1,CDO DC,Dipolog DC,CDO DCDipolog DC,,280,13.2,280,279,293.2,147,74,40,35,3,3,43,38,by land,,,12,NO,1.3000000000000114,,279,,,279.56,266.36
 1,Dipolog DC,CDO DC,Dipolog DCCDO DC,,280,11.9,280,279,291.9,146,73,40,35,3,2,43,37,by land,,,12,NO,1.3000000000000114,,279,,,279.88,267.98
-1,El Salvador Hub,Iligan Santa Filomena Hub,El Salvador HubIligan Santa Filomena Hub,,0,0,0,67,0,0,0,0,0,0,0,0,0,by land,,,6,NO,67,,67,,,,
-1,Iligan Santa Filomena Hub,El Salvador Hub,Iligan Santa Filomena HubEl Salvador Hub,,0,0,67,67,67,34,17,10,9,0,0,10,9,by land,,,6,NO,67,,,,,,
+1,El Salvador Hub,Iligan Santa Filomena Hub,El Salvador HubIligan Santa Filomena Hub,,0,0,67,67,67,34,17,10,9,0,0,10,9,by land,,,6,YES,0,,67,,,,
+1,Iligan Santa Filomena Hub,El Salvador Hub,Iligan Santa Filomena HubEl Salvador Hub,,0,0,67,67,67,34,17,10,9,0,0,10,9,by land,,,6,YES,0,,,,,,
 1,Iligan Santa Filomena Hub,Iligan Hub,Iligan Santa Filomena HubIligan Hub,,0,0,6,6,6,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,6,,,,
-1,Iligan Hub,Iligan Tubod Hub,Iligan HubIligan Tubod Hub,,0,0,0,4,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,4,,,,
-1,Iligan Tubod Hub,Iligan Hub,Iligan Tubod HubIligan Hub,,0,0,0,4,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,4,,,,
+1,Iligan Hub,Iligan Tubod Hub,Iligan HubIligan Tubod Hub,,0,0,4,4,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
+1,Iligan Tubod Hub,Iligan Hub,Iligan Tubod HubIligan Hub,,0,0,4,4,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
 1,Iligan Hub,Iligan Santa Filomena Hub,Iligan HubIligan Santa Filomena Hub,,0,0,6,6,6,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,6,,,,
 1,Iligan Santa Filomena Hub,CDO DC,Iligan Santa Filomena HubCDO DC,,0,0,80,80,80,40,20,12,10,0,0,12,10,by land,,,6,YES,0,,80,,,,
 1,Iligan Tubod Hub,CDO DC,Iligan Tubod HubCDO DC,,0,0,92,89,92,46,23,14,12,0,0,14,12,by land,,,6,YES,0,,89,,,,
@@ -324,61 +324,61 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,CDO DC,Iligan Hub,CDO DCIligan Hub,,0,0,86,86,86,43,22,13,11,0,0,13,11,by land,,,6,YES,0,,86,,,,
 1,CDO GUSA Hub,CDO DC,CDO GUSA HubCDO DC,,0,0,9,6,9,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,6,,,,
 1,CDO DC,ILIGAN TUBOD Hub,CDO DCILIGAN TUBOD Hub,,0,0,92,89,92,46,23,14,12,0,0,14,12,by land,,,6,YES,0,,89,,,,
-1,CDO Hub,Agusan Hub,CDO HubAgusan Hub,,0,0,0,15,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,15,,,,
-1,Agusan Hub,CDO Hub,Agusan HubCDO Hub,,0,0,0,15,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
-1,CDO Divisoria Hub,CDO Macasandig Hub,CDO Divisoria HubCDO Macasandig Hub,,0,0,0,5,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,5,,,,
-1,CDO Macasandig Hub,CDO Divisoria Hub,CDO Macasandig HubCDO Divisoria Hub,,0,0,0,5,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
+1,CDO Hub,Agusan Hub,CDO HubAgusan Hub,,0,0,15,15,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
+1,Agusan Hub,CDO Hub,Agusan HubCDO Hub,,0,0,15,15,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,,,,,
+1,CDO Divisoria Hub,CDO Macasandig Hub,CDO Divisoria HubCDO Macasandig Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
+1,CDO Macasandig Hub,CDO Divisoria Hub,CDO Macasandig HubCDO Divisoria Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,,,,,
 1,Agusan Hub,Surigao DC,Agusan HubSurigao DC,,0,0,279,279,279,140,70,40,35,0,0,40,35,by land,,,12,YES,0,,279,,,,
 1,Surigao DC,Agusan Hub,Surigao DCAgusan Hub,,0,0,279,279,279,140,70,40,35,0,0,40,35,by land,,,12,YES,0,,,,,,
-1,Iloilo DC,Aklan Hub,Iloilo DCAklan Hub,,149,0,0,149,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,149,,,149.2,149.2
+1,Iloilo DC,Aklan Hub,Iloilo DCAklan Hub,,149,0,149,149,149,75,38,22,19,0,0,22,19,by land,,,12,YES,0,,149,,,149.2,149.2
 1,Aklan Hub,Ibajay Hub,Aklan HubIbajay Hub,,33,1.1,33,32,34.1,18,9,5,5,1,1,6,6,by land,,,6,NO,1.1000000000000014,,32,,,33.36,32.26
 1,Ibajay Hub,Aklan Hub,Ibajay HubAklan Hub,,33,0,33,32,33,17,9,5,5,0,0,5,5,by land,,,6,NO,1.1000000000000014,,32,,,33.36,33.36
 1,Ibajay Hub,Malay Aklan Hub,Ibajay HubMalay Aklan Hub,,37,1,37,36,38,19,10,6,5,1,1,7,6,by land,,,6,NO,0.7000000000000028,,36,,,35.92,34.92
 1,Malay Aklan Hub,Iloilo DC,Malay Aklan HubIloilo DC,,219,1.7,214,212,215.7,108,54,31,27,1,1,32,28,by land,,,12,NO,0.5,,212,,,214.24,212.54
 1,Malay Aklan Hub,Ibajay Hub,Malay Aklan HubIbajay Hub,,37,1.7,37,36,38.7,20,10,6,5,1,1,7,6,by land,,,6,NO,0.7000000000000028,,36,,,35.92,34.22
 1,Ibajay Hub,Iloilo DC,Ibajay HubIloilo DC,,177,0,177,177,177,89,45,26,23,0,0,26,23,by land,,,12,NO,1.0999999999999943,,177,,,178.32,178.32
-1,Iloilo DC,Barotac Viejo Hub,Iloilo DCBarotac Viejo Hub,,49,0,0,49,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,49,,,48.5,48.5
-1,Barotac Viejo Hub,Sara Hub,Barotac Viejo HubSara Hub,,44,2.1,0,44,2.1,2,1,0,0,1,1,1,1,by land,,,6,NO,2.1,,44,,,42.94,40.84
+1,Iloilo DC,Barotac Viejo Hub,Iloilo DCBarotac Viejo Hub,,49,0,49,49,49,25,13,7,7,0,0,7,7,by land,,,6,YES,0,,49,,,48.5,48.5
+1,Barotac Viejo Hub,Sara Hub,Barotac Viejo HubSara Hub,,44,2.1,44,44,46.1,24,12,7,6,1,1,8,7,by land,,,6,NO,2.1000000000000014,,44,,,42.94,40.84
 1,Sara Hub,Balasan Hub,Sara HubBalasan Hub,,27,0,27,26,27,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,26,,,27.1,27.1
 1,Balasan Hub,Iloilo DC,Balasan HubIloilo DC,,117,1.4,117,117,118.4,60,30,17,15,1,1,18,16,by land,,,6,NO,1.4000000000000057,,117,,,118.98,117.58
 1,Balasan Hub,Sara Hub,Balasan HubSara Hub,,27,0,27,26,27,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,26,,,27.1,27.1
-1,Sara Hub,Barotac Viejo Hub,Sara HubBarotac Viejo Hub,,44,0,0,44,0,0,0,0,0,0,0,0,0,by land,,,6,NO,2.1,,44,,,42.94,42.94
-1,Barotac Viejo Hub,Iloilo DC,Barotac Viejo HubIloilo DC,,49,0,0,49,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,49,,,48.5,48.5
-1,Sara Hub,Iloilo DC,Sara HubIloilo DC,,91,1.4,91,91,92.4,47,24,13,12,1,1,14,13,by land,,,6,NO,92.4,,91,,,91.92,90.52
+1,Sara Hub,Barotac Viejo Hub,Sara HubBarotac Viejo Hub,,44,0,44,44,44,22,11,7,6,0,0,7,6,by land,,,6,NO,2.1000000000000014,,44,,,42.94,42.94
+1,Barotac Viejo Hub,Iloilo DC,Barotac Viejo HubIloilo DC,,49,0,49,49,49,25,13,7,7,0,0,7,7,by land,,,6,YES,0,,49,,,48.5,48.5
+1,Sara Hub,Iloilo DC,Sara HubIloilo DC,,91,1.4,91,91,92.4,47,24,13,12,1,1,14,13,by land,,,6,NO,1.4000000000000057,,91,,,91.92,90.52
 1,Iloilo DC,Balasan Hub,Iloilo DCBalasan Hub,,117,0,117,118,117,59,30,17,15,0,0,17,15,by land,,,6,NO,1.4000000000000057,,118,,,118.98,118.98
-1,Iloilo DC,Sara Hub,Iloilo DCSara Hub,,91,0,0,91,0,0,0,0,0,0,0,0,0,by land,,,6,NO,92.4,,91,,,91.92,91.92
+1,Iloilo DC,Sara Hub,Iloilo DCSara Hub,,91,0,91,91,91,46,23,13,12,0,0,13,12,by land,,,6,NO,1.4000000000000057,,91,,,91.92,91.92
 1,Iloilo DC,Mandurriao Hub,Iloilo DCMandurriao Hub,,0,0,16,14,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
 1,Mandurriao Hub,Iloilo DC,Mandurriao HubIloilo DC,,0,0,16,14,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
 1,Iloilo DC,Iloilo Hub,Iloilo DCIloilo Hub,,0,0,17,20,17,9,5,3,3,0,0,3,3,by land,,,6,YES,0,,20,,,,
 1,Iloilo Hub,Iloilo DC,Iloilo HubIloilo DC,,0,0,17,17,17,9,5,3,3,0,0,3,3,by land,,,6,YES,0,,17,,,,
 1,Mandurriao Hub,Iloilo Hub,Mandurriao HubIloilo Hub,,0,0,6,4,6,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
 1,Iloilo Hub,Mandurriao Hub,Iloilo HubMandurriao Hub,,0,0,6,4,6,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
-1,Iloilo Hub,Oton Hub,Iloilo HubOton Hub,,0,0,0,8,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,8,,,,
+1,Iloilo Hub,Oton Hub,Iloilo HubOton Hub,,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,8,,,,
 1,Oton Hub,Iloilo DC,Oton HubIloilo DC,,0,0,22,22,22,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,22,,,,
-1,Oton Hub,Iloilo Hub,Oton HubIloilo Hub,,0,0,0,8,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,8,,,,
+1,Oton Hub,Iloilo Hub,Oton HubIloilo Hub,,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,8,,,,
 1,Iloilo DC,Anini-y Hub,Iloilo DCAnini-y Hub,,100,0,100,99,100,50,25,15,13,0,0,15,13,by land,,,6,YES,0,,99,,,99.7,99.7
 1,Anini-y Hub,Iloilo DC,Anini-y HubIloilo DC,,100,0,100,99,100,50,25,15,13,0,0,15,13,by land,,,6,YES,0,,99,,,99.7,99.7
 1,Iloilo DC,Miagao Hub,Iloilo DCMiagao Hub,,50,0,50,48,50,25,13,8,7,0,0,8,7,by land,,,6,YES,0,,48,,,49.1,49.1
-1,Miagao Hub,Anini-y Hub,Miagao HubAnini-y Hub,,50,0,0,51,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,51,,,50.6,50.6
-1,Anini-y Hub,Miagao Hub,Anini-y HubMiagao Hub,,50,0,0,51,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,51,,,50.6,50.6
+1,Miagao Hub,Anini-y Hub,Miagao HubAnini-y Hub,,50,0,51,51,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,51,,,50.6,50.6
+1,Anini-y Hub,Miagao Hub,Anini-y HubMiagao Hub,,50,0,51,51,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,51,,,50.6,50.6
 1,Miagao Hub,Iloilo DC,Miagao HubIloilo DC,,50,0,50,48,50,25,13,8,7,0,0,8,7,by land,,,6,YES,0,,48,,,49.1,49.1
 1,Iloilo DC,Capiz Roxas Hub,Iloilo DCCapiz Roxas Hub,,104,0,104,103,104,52,26,15,13,0,0,15,13,by land,,,6,YES,0,,103,,,104.3,104.3
 1,Capiz Roxas Hub,Iloilo DC,Capiz Roxas HubIloilo DC,,104,0,104,103,104,52,26,15,13,0,0,15,13,by land,,,6,YES,0,,103,,,102.8,102.8
 1,Iloilo DC,Cabatuan Hub,Iloilo DCCabatuan Hub,,0,0,15,15,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
-1,Cabatuan Hub,Capiz Roxas Hub,Cabatuan HubCapiz Roxas Hub,,0,0,0,108,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,108,,,,
-1,Capiz Roxas Hub,Cabatuan Hub,Capiz Roxas HubCabatuan Hub,,0,0,0,108,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
+1,Cabatuan Hub,Capiz Roxas Hub,Cabatuan HubCapiz Roxas Hub,,0,0,108,108,108,54,27,16,14,0,0,16,14,by land,,,6,YES,0,,108,,,,
+1,Capiz Roxas Hub,Cabatuan Hub,Capiz Roxas HubCabatuan Hub,,0,0,108,108,108,54,27,16,14,0,0,16,14,by land,,,6,YES,0,,,,,,
 1,Iloilo DC,Mambusao Hub,Iloilo DCMambusao Hub,,85,0,85,85,85,43,22,13,11,0,0,13,11,by land,,,6,YES,0,,85,,,85.2,85.2
-1,Mambusao Hub,Capiz Roxas Hub,Mambusao HubCapiz Roxas Hub,,31,0,0,31,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,31,,,31.8,31.8
-1,Capiz Roxas Hub,Mambusao Hub,Capiz Roxas HubMambusao Hub,,31,0,0,31,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,31,,,30.3,30.3
+1,Mambusao Hub,Capiz Roxas Hub,Mambusao HubCapiz Roxas Hub,,31,0,31,31,31,16,8,5,4,0,0,5,4,by land,,,6,YES,0,,31,,,31.8,31.8
+1,Capiz Roxas Hub,Mambusao Hub,Capiz Roxas HubMambusao Hub,,31,0,31,31,31,16,8,5,4,0,0,5,4,by land,,,6,YES,0,,31,,,30.3,30.3
 1,Mambusao Hub,Iloilo DC,Mambusao HubIloilo DC,,85,0,85,85,85,43,22,13,11,0,0,13,11,by land,,,6,YES,0,,85,,,85.2,85.2
-1,Mambusao Hub,Pontevedra Hub,Mambusao HubPontevedra Hub,,31,0,0,31,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,31,,,30.6,30.6
-1,Pontevedra Hub,Iloilo DC,Pontevedra HubIloilo DC,,103,0,0,103,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,103,,,103.1,103.1
-1,Pontevedra Hub,Mambusao Hub,Pontevedra HubMambusao Hub,,31,0,0,31,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,31,,,30.6,30.6
+1,Mambusao Hub,Pontevedra Hub,Mambusao HubPontevedra Hub,,31,0,31,31,31,16,8,5,4,0,0,5,4,by land,,,6,YES,0,,31,,,30.6,30.6
+1,Pontevedra Hub,Iloilo DC,Pontevedra HubIloilo DC,,103,0,103,103,103,52,26,15,13,0,0,15,13,by land,,,6,YES,0,,103,,,103.1,103.1
+1,Pontevedra Hub,Mambusao Hub,Pontevedra HubMambusao Hub,,31,0,31,31,31,16,8,5,4,0,0,5,4,by land,,,6,YES,0,,31,,,30.6,30.6
 1,Iloilo DC,Passi Hub,Iloilo DCPassi Hub,,0,0,44,43,44,22,11,7,6,0,0,7,6,by land,,,6,YES,0,,43,,,,
 1,Passi Hub,Iloilo DC,Passi HubIloilo DC,,0,0,44,43,44,22,11,7,6,0,0,7,6,by land,,,6,YES,0,,43,,,,
 1,Iloilo DC,Pototan Hub,Iloilo DCPototan Hub,,0,0,21,20,21,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,20,,,,
-1,Pototan Hub,Pontevedra Hub,Pototan HubPontevedra Hub,,94,0,0,84,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,84,,,83.7,83.7
-1,Pontevedra Hub,Pototan Hub,Pontevedra HubPototan Hub,,94,0,0,84,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,84,,,83.7,83.7
+1,Pototan Hub,Pontevedra Hub,Pototan HubPontevedra Hub,,94,0,84,84,84,42,21,12,11,0,0,12,11,by land,,,6,YES,0,,84,,,83.7,83.7
+1,Pontevedra Hub,Pototan Hub,Pontevedra HubPototan Hub,,94,0,84,84,84,42,21,12,11,0,0,12,11,by land,,,6,YES,0,,84,,,83.7,83.7
 1,Pototan Hub,Iloilo DC,Pototan HubIloilo DC,,0,0,21,20,21,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,20,,,,
 1,Iloilo DC,Guimaras Hub,Iloilo DCGuimaras Hub,,29,0,29,29,29,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,29,,,29.1,29.1
 1,Guimaras Hub,Iloilo DC,Guimaras HubIloilo DC,,29,0,29,28,29,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,28,,,29,29
@@ -390,26 +390,26 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,San Jose Antique Hub,Oton Hub,San Jose Antique HubOton Hub,,0,0,85,85,85,43,22,13,11,0,0,13,11,by land,,,6,YES,0,,,,,85.29,82.49
 1,Cabatuan Hub,Passi Hub,Cabatuan HubPassi Hub,,0,0,44,44,44,22,11,7,6,0,0,7,6,by land,,,6,YES,0,,44,,,44.1,41.6
 1,Passi Hub,Cabatuan Hub,Passi HubCabatuan Hub,,0,0,44,44,44,22,11,7,6,0,0,7,6,by land,,,6,YES,0,,,,,44.05,44.05
-1,Iloilo DC,Jaro Hub,Iloilo DCJaro Hub,,0,0,0,12,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,12,,,9.2,9.2
-1,Jaro Hub,Iloilo City Proper Hub,Jaro HubIloilo City Proper Hub,,0,0,0,5,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,5,,,,
+1,Iloilo DC,Jaro Hub,Iloilo DCJaro Hub,,0,0,12,12,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,12,,,9.2,9.2
+1,Jaro Hub,Iloilo City Proper Hub,Jaro HubIloilo City Proper Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
 1,Iloilo City Proper Hub,Iloilo DC,Iloilo City Proper HubIloilo DC,,0,0,15,14,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
-1,Iloilo City Proper Hub,Jaro Hub,Iloilo City Proper HubJaro Hub,,0,0,0,5,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,5,,,,
-1,Jaro Hub,Iloilo DC,Jaro HubIloilo DC,,0,0,0,12,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,12,,,,
-1,Pototan Hub,Barotac Viejo Hub,Pototan HubBarotac Viejo Hub,,0,0,0,35,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,35,,,,
-1,Barotac Viejo Hub,Pototan Hub,Barotac Viejo HubPototan Hub,,0,0,0,35,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
-1,Mambusao Hub,Aklan Hub,Mambusao HubAklan Hub,,0,0,0,64,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,64,,,,
-1,Aklan Hub,Mambusao Hub,Aklan HubMambusao Hub,,0,0,0,64,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
+1,Iloilo City Proper Hub,Jaro Hub,Iloilo City Proper HubJaro Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
+1,Jaro Hub,Iloilo DC,Jaro HubIloilo DC,,0,0,12,12,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,12,,,,
+1,Pototan Hub,Barotac Viejo Hub,Pototan HubBarotac Viejo Hub,,0,0,35,35,35,18,9,5,5,0,0,5,5,by land,,,6,YES,0,,35,,,,
+1,Barotac Viejo Hub,Pototan Hub,Barotac Viejo HubPototan Hub,,0,0,35,35,35,18,9,5,5,0,0,5,5,by land,,,6,YES,0,,,,,,
+1,Mambusao Hub,Aklan Hub,Mambusao HubAklan Hub,,0,0,64,64,64,32,16,10,8,0,0,10,8,by land,,,6,YES,0,,64,,,,
+1,Aklan Hub,Mambusao Hub,Aklan HubMambusao Hub,,0,0,64,64,64,32,16,10,8,0,0,10,8,by land,,,6,YES,0,,,,,,
 1,Jaro Hub,Lapaz Hub,Jaro HubLapaz Hub,,0,0,5,6,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,6,,,,
 1,Lapaz Hub,Iloilo City Proper Hub,Lapaz HubIloilo City Proper Hub,,0,0,7,5,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,5,,,,
 1,Cabatuan Hub,Iloilo DC,Cabatuan HubIloilo DC,,0,0,15,14,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
 1,Iloilo DC,Lapaz Hub,Iloilo DCLapaz Hub,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
-1,Passi Hub,Pontevedra Hub,Passi HubPontevedra Hub,,67,0,0,66,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,66,,,66.3,66.3
-1,Pontevedra Hub,Passi Hub,Pontevedra HubPassi Hub,,67,0,0,66,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,66.3,66.3
+1,Passi Hub,Pontevedra Hub,Passi HubPontevedra Hub,,67,0,66,66,66,33,17,10,9,0,0,10,9,by land,,,6,YES,0,,66,,,66.3,66.3
+1,Pontevedra Hub,Passi Hub,Pontevedra HubPassi Hub,,67,0,66,66,66,33,17,10,9,0,0,10,9,by land,,,6,YES,0,,,,,66.3,66.3
 1,Lapaz Hub,Iloilo DC,Lapaz HubIloilo DC,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
 1,Cabatuan Hub,Pototan Hub,Cabatuan HubPototan Hub,,0,0,26,25,26,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,25,,,,
 1,Jaro Hub,Mandurriao Hub,Jaro HubMandurriao Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,Mandurriao Hub,Jaro Hub,Mandurriao HubJaro Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,,,,,
-1,Oton Hub,Anini-y Hub,Oton HubAnini-y Hub,,0,0,0,77,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,77,,,,
+1,Oton Hub,Anini-y Hub,Oton HubAnini-y Hub,,0,0,77,77,77,39,20,11,10,0,0,11,10,by land,,,6,YES,0,,77,,,,
 1,Iloilo DC,Iloilo City Proper Hub,Iloilo DCIloilo City Proper Hub,,0,0,15,15,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
 1,Ibajay Hub,Culasi Hub,Ibajay HubCulasi Hub,,0,0,56,56,56,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,56,,,,
 1,Culasi Hub,Bugasong Hub,Culasi HubBugasong Hub,,48,0,48,48,48,24,12,7,6,0,0,7,6,by land,,,6,YES,0,,48,,,47.7,47.7
@@ -417,65 +417,65 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Ibajay Hub,Bugasong Hub,Ibajay HubBugasong Hub,,0,0,104,104,104,52,26,15,13,0,0,15,13,by land,,,6,YES,0,,104,,,,
 1,Bugasong Hub,Culasi Hub,Bugasong HubCulasi Hub,,48,0,48,48,48,24,12,7,6,0,0,7,6,by land,,,6,YES,0,,48,,,47.7,47.7
 1,Culasi Hub,Ibajay Hub,Culasi HubIbajay Hub,,0,0,56,56,56,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,56,,,,
-1,Aklan Hub,Banga Hub,Aklan HubBanga Hub,,0,0,0,14,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,14,,,,
+1,Aklan Hub,Banga Hub,Aklan HubBanga Hub,,0,0,14,14,14,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
 1,Banga Hub,Altavas Hub,Banga HubAltavas Hub,,26,0,26,26,26,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,26,,,25.8,25.8
-1,Altavas Hub,Aklan Hub,Altavas HubAklan Hub,,0,0,0,40,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,40,,,,
-1,Banga Hub,Aklan Hub,Banga HubAklan Hub,,0,0,0,14,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,14,,,,
-1,Aklan Hub,Altavas Hub,Aklan HubAltavas Hub,,0,0,0,40,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,40,,,,
+1,Altavas Hub,Aklan Hub,Altavas HubAklan Hub,,0,0,40,40,40,20,10,6,5,0,0,6,5,by land,,,6,YES,0,,40,,,,
+1,Banga Hub,Aklan Hub,Banga HubAklan Hub,,0,0,14,14,14,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
+1,Aklan Hub,Altavas Hub,Aklan HubAltavas Hub,,0,0,40,40,40,20,10,6,5,0,0,6,5,by land,,,6,YES,0,,40,,,,
 1,Altavas Hub,Banga Hub,Altavas HubBanga Hub,,26,0,26,26,26,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,26,,,25.8,25.8
 1,Mandurriao Hub,Oton Hub,Mandurriao HubOton Hub,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
 1,Oton Hub,Mandurriao Hub,Oton HubMandurriao Hub,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
 1,Anini-y Hub,San Jose Antique Hub,Anini-y HubSan Jose Antique Hub,,0,0,42,42,42,21,11,6,6,0,0,6,6,by land,,,6,YES,0,,42,,,,
 1,San Jose Antique Hub,Anini-y Hub,San Jose Antique HubAnini-y Hub,,0,0,42,42,42,21,11,6,6,0,0,6,6,by land,,,6,YES,0,,42,,,,
 1,San Jose Antique Hub,Miagao Hub,San Jose Antique HubMiagao Hub,,0,0,59,59,59,30,15,9,8,0,0,9,8,by land,,,6,YES,0,,59,,,,
-1,Anini-y Hub,Oton Hub,Anini-y HubOton Hub,,0,0,0,77,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,77,,,,
-1,Pototan Hub,Passi Hub,Pototan HubPassi Hub,,0,0,24,24,24,12,6,4,3,0,0,4,3,by land,,,6,NO,24,,24,,,,
-1,Passi Hub,Pototan Hub,Passi HubPototan Hub,,0,0,0,24,0,0,0,0,0,0,0,0,0,by land,,,6,NO,24,,24,,,,
+1,Anini-y Hub,Oton Hub,Anini-y HubOton Hub,,0,0,77,77,77,39,20,11,10,0,0,11,10,by land,,,6,YES,0,,77,,,,
+1,Pototan Hub,Passi Hub,Pototan HubPassi Hub,,0,0,24,24,24,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,24,,,,
+1,Passi Hub,Pototan Hub,Passi HubPototan Hub,,0,0,24,24,24,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,24,,,,
 1,Pototan Hub,Cabatuan Hub,Pototan HubCabatuan Hub,,0,0,26,25,26,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,25,,,,
-1,Aklan Hub,Iloilo DC,Aklan HubIloilo DC,,149,0,0,149,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,149,,,149.2,149.2
+1,Aklan Hub,Iloilo DC,Aklan HubIloilo DC,,149,0,149,149,149,75,38,22,19,0,0,22,19,by land,,,12,YES,0,,149,,,149.2,149.2
 1,Iloilo DC,Ibajay Hub,Iloilo DCIbajay Hub,,177,1.1,177,177,178.1,90,45,26,23,1,1,27,24,by land,,,12,NO,1.0999999999999943,,177,,,178.32,177.22
 1,Iloilo DC,Malay Aklan Hub,Iloilo DCMalay Aklan Hub,,214,2.2,214,212,216.2,109,55,31,27,1,1,32,28,by land,,,12,NO,0.5,,212,,,214,212.04
-1,Iloilo DC,Pontevedra Hub,Iloilo DCPontevedra Hub,,103,0,0,103,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,103,,,103.1,103.1
-1,Passi Hub,Mambusao Hub,Passi HubMambusao Hub,,0,0,0,48,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,48,,,,
-1,Mambusao Hub,Passi Hub,Mambusao HubPassi Hub,,0,0,0,48,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,48,,,,
+1,Iloilo DC,Pontevedra Hub,Iloilo DCPontevedra Hub,,103,0,103,103,103,52,26,15,13,0,0,15,13,by land,,,6,YES,0,,103,,,103.1,103.1
+1,Passi Hub,Mambusao Hub,Passi HubMambusao Hub,,0,0,48,48,48,24,12,7,6,0,0,7,6,by land,,,6,YES,0,,48,,,,
+1,Mambusao Hub,Passi Hub,Mambusao HubPassi Hub,,0,0,48,48,48,24,12,7,6,0,0,7,6,by land,,,6,YES,0,,48,,,,
 1,Passi Hub,Capiz Roxas Hub,Passi HubCapiz Roxas Hub,,0,0,68.6,62,68.6,35,18,10,9,0,0,10,9,by land,,,6,YES,0,,62,,,,
 1,Pototan Hub,Capiz Roxas Hub,Pototan HubCapiz Roxas Hub,,0,0,85.9,83,85.9,43,22,13,11,0,0,13,11,by land,,,6,YES,0,,83,,,,
-1,Cabatuan Hub,Pontevedra Hub,Cabatuan HubPontevedra Hub,,108,1.2,0,109,1.2,1,1,0,0,1,1,1,1,by land,,,6,NO,1.2,,109,,,108.04,106.84
-1,Pontevedra Hub,Cabatuan Hub,Pontevedra HubCabatuan Hub,,108,0,0,109,0,0,0,0,0,0,0,0,0,by land,,,6,NO,1.2,,109,,,108,108
+1,Cabatuan Hub,Pontevedra Hub,Cabatuan HubPontevedra Hub,,108,1.2,109,109,110.2,56,28,16,14,1,1,17,15,by land,,,6,NO,1.2000000000000028,,109,,,108.04,106.84
+1,Pontevedra Hub,Cabatuan Hub,Pontevedra HubCabatuan Hub,,108,0,109,109,109,55,28,16,14,0,0,16,14,by land,,,6,NO,1.2000000000000028,,109,,,108,108
 1,Capiz Roxas Hub,Pototan Hub,Capiz Roxas HubPototan Hub,,0,0,85.9,84,85.9,43,22,13,11,0,0,13,11,by land,,,6,YES,0,,84,,,,
 1,Capiz Roxas Hub,Passi Hub,Capiz Roxas HubPassi Hub,,0,0,68.6,62,68.6,35,18,10,9,0,0,10,9,by land,,,6,YES,0,,62,,,,
 1,Culasi Hub,New Culasi Hub,Culasi HubNew Culasi Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,#N/A (Did not find value 'Culasi HubNew Culasi Hub' in XLOOKUP evaluation.),,,,
 1,New Culasi Hub,Culasi Hub,New Culasi HubCulasi Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,,,,,
 1,Surigao DC,Surigao City Downtown Hub,Surigao DCSurigao City Downtown Hub,,4,0,4,4,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,4.1,4.1
 1,Surigao City Downtown Hub,Surigao DC,Surigao City Downtown HubSurigao DC,,4,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,4.1,4.1
-1,Surigao City Downtown Hub,Mainit Hub,Surigao City Downtown HubMainit Hub,,0,0,0,44,0,0,0,0,0,0,0,0,0,by land,,,6,NO,44,,44,,,,
+1,Surigao City Downtown Hub,Mainit Hub,Surigao City Downtown HubMainit Hub,,0,0,44,44,44,22,11,7,6,0,0,7,6,by land,,,6,YES,0,,44,,,,
 1,Mainit Hub,Surigao DC,Mainit HubSurigao DC,,0,0,42,42,42,21,11,6,6,0,0,6,6,by land,,,6,YES,0,,42,,,,
 1,Surigao City Downtown Hub,Cantilan Hub,Surigao City Downtown HubCantilan Hub,,116,3.2,116,116,119.2,60,30,17,15,1,1,18,16,by land,,,12,NO,1.8999999999999915,,116,,,115.77,112.57
-1,Cantilan Hub,Surigao DC,Cantilan HubSurigao DC,,114,5.1,0,113,5.1,3,2,0,0,2,1,2,1,by land,,,6,NO,1.8999999999999995,,113,,,113.52,108.42
+1,Cantilan Hub,Surigao DC,Cantilan HubSurigao DC,,114,5.1,113,113,118.1,60,30,17,15,2,1,19,16,by land,,,6,NO,1.8999999999999915,,113,,,113.52,108.42
 1,Cantilan Hub,Tandag Hub,Cantilan HubTandag Hub,,69,2.5,69,69,71.5,36,18,10,9,1,1,11,10,by land,,,6,NO,1.2999999999999972,,68,,,68.55,66.05
-1,Tandag Hub,Surigao DC,Tandag HubSurigao DC,,179,6.3,179,179,185.3,93,47,26,23,2,2,28,25,by land,,,12,NO,179.60000000000002,,179,,,179.52,173.22
-1,Surigao DC,Cantilan Hub,Surigao DCCantilan Hub,,113,3.2,0,113,3.2,2,1,0,0,1,1,1,1,by land,,,6,NO,1.8999999999999995,,113,,,113.51,110.31
-1,Surigao DC,Tandag Hub,Surigao DCTandag Hub,,179,5.7,0,179,5.7,3,2,0,0,2,1,2,1,by land,,,6,NO,179.60000000000002,,179,,,179.49,173.79
+1,Tandag Hub,Surigao DC,Tandag HubSurigao DC,,179,6.3,179,179,185.3,93,47,26,23,2,2,28,25,by land,,,12,NO,0.6000000000000227,,179,,,179.52,173.22
+1,Surigao DC,Cantilan Hub,Surigao DCCantilan Hub,,113,3.2,113,113,116.2,59,30,17,15,1,1,18,16,by land,,,6,NO,1.8999999999999915,,113,,,113.51,110.31
+1,Surigao DC,Tandag Hub,Surigao DCTandag Hub,,179,5.7,179,179,184.7,93,47,26,23,2,1,28,24,by land,,,12,NO,0.6000000000000227,,179,,,179.49,173.79
 1,Surigao DC,Cabadbaran Hub,Surigao DCCabadbaran Hub,,0,0,92,92,92,46,23,14,12,0,0,14,12,by land,,,6,YES,0,,92,,,,
 1,Cabadbaran Hub,Surigao DC,Cabadbaran HubSurigao DC,,0,0,92,91,92,46,23,14,12,0,0,14,12,by land,,,6,YES,0,,91,,,,
 1,Surigao DC,Mainit Hub,Surigao DCMainit Hub,,0,0,42,41,42,21,11,6,6,0,0,6,6,by land,,,6,YES,0,,41,,,,
 1,Mainit Hub,Cabadbaran Hub,Mainit HubCabadbaran Hub,,0,0,60,59,60,30,15,9,8,0,0,9,8,by land,,,6,YES,0,,59,,,,
 1,Surigao DC,Butuan Ampayon Hub,Surigao DCButuan Ampayon Hub,,0,0,111,111,111,56,28,16,14,0,0,16,14,by land,,,6,YES,0,,111,,,,
-1,Butuan Ampayon Hub,Butuan Hub,Butuan Ampayon HubButuan Hub,,0,0,0,9,0,0,0,0,0,0,0,0,0,by land,,,6,NO,9,,9,,,,
+1,Butuan Ampayon Hub,Butuan Hub,Butuan Ampayon HubButuan Hub,,0,0,9,9,9,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,9,,,,
 1,Butuan Hub,Butuan Ambago Hub,Butuan HubButuan Ambago Hub,,0,0,13,13,13,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,13,,,,
 1,Butuan Ambago Hub,Buenavista Hub,Butuan Ambago HubBuenavista Hub,,0,0,15,14,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
 1,Buenavista Hub,Gingoog Hub,Buenavista HubGingoog Hub,,61,3.6,61,60,64.6,33,17,9,8,1,1,10,9,by land,,,6,NO,0.9999999999999929,,60,,,61.59,57.99
-1,Gingoog Hub,Surigao DC,Gingoog HubSurigao DC,,200,4.7,0,200,4.7,3,2,0,0,1,1,1,1,by land,,,6,NO,0.7999999999999998,,200,,,199.45,194.75
+1,Gingoog Hub,Surigao DC,Gingoog HubSurigao DC,,200,4.7,200,200,204.7,103,52,29,25,1,1,30,26,by land,,,12,NO,0.8000000000000114,,200,,,199.45,194.75
 1,Butuan Ambago Hub,Surigao DC,Butuan Ambago HubSurigao DC,,0,0,124,124,124,62,31,18,16,0,0,18,16,by land,,,12,YES,0,,124,,,,
-1,Butuan Hub,Surigao DC,Butuan HubSurigao DC,,0,0,0,117,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,117,,,,
-1,Cabadbaran Hub,Butuan Ampayon Hub,Cabadbaran HubButuan Ampayon Hub,,0,0,0,22,0,0,0,0,0,0,0,0,0,by land,,,6,NO,22,,22,,,,
+1,Butuan Hub,Surigao DC,Butuan HubSurigao DC,,0,0,117,117,117,59,30,17,15,0,0,17,15,by land,,,6,YES,0,,117,,,,
+1,Cabadbaran Hub,Butuan Ampayon Hub,Cabadbaran HubButuan Ampayon Hub,,0,0,22,22,22,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,22,,,,
 1,Butuan Ampayon Hub,Surigao DC,Butuan Ampayon HubSurigao DC,,0,0,111,111,111,56,28,16,14,0,0,16,14,by land,,,6,YES,0,,111,,,,
 1,Surigao DC,Butuan Ambago Hub,Surigao DCButuan Ambago Hub,,0,0,124,123,124,62,31,18,16,0,0,18,16,by land,,,12,YES,0,,123,,,,
-1,Surigao DC,Buenavista Hub,Surigao DCBuenavista Hub,,0,0,0,139,0,0,0,0,0,0,0,0,0,by land,,,6,NO,139,,139,,,,
+1,Surigao DC,Buenavista Hub,Surigao DCBuenavista Hub,,0,0,139,139,139,70,35,20,18,0,0,20,18,by land,,,12,YES,0,,139,,,,
 1,Gingoog Hub,CDO DC,Gingoog HubCDO DC,,96,19.7,96,96,115.7,58,29,14,12,4,4,18,16,by land,,,6,NO,2.700000000000003,,96,,,96,76.3
 1,CDO DC,Gingoog Hub,CDO DCGingoog Hub,,96,17,96,96,113,57,29,14,12,4,3,18,15,by land,,,6,NO,2.700000000000003,,,,,97.33,80.33
-1,Surigao DC,San Francisco Hub,Surigao DCSan Francisco Hub,,0,0,0,192,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,192,,,,
-1,San Francisco Hub,Surigao DC,San Francisco HubSurigao DC,,0,0,0,192,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,192,,,,
+1,Surigao DC,San Francisco Hub,Surigao DCSan Francisco Hub,,0,0,192,192,192,96,48,28,24,0,0,28,24,by land,,,12,YES,0,,192,,,,
+1,San Francisco Hub,Surigao DC,San Francisco HubSurigao DC,,0,0,192,192,192,96,48,28,24,0,0,28,24,by land,,,12,YES,0,,192,,,,
 1,Surigao DC,Bayugan Hub,Surigao DCBayugan Hub,,0,0,150,147,150,75,38,22,19,0,0,22,19,by land,,,12,YES,0,,147,,,,
 1,Bayugan Hub,San Francisco Hub,Bayugan HubSan Francisco Hub,,0,0,45,44,45,23,12,7,6,0,0,7,6,by land,,,6,YES,0,,44,,,,
 1,Bayugan Hub,Surigao DC,Bayugan HubSurigao DC,,0,0,150,147,150,75,38,22,19,0,0,22,19,by land,,,12,YES,0,,147,,,,
@@ -483,9 +483,9 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Davao DC,San Francisco Hub,Davao DCSan Francisco Hub,,0,0,189,189,189,95,48,27,24,0,0,27,24,by land,,,12,YES,0,,,,,,
 1,San Francisco Hub,Bislig City Hub,San Francisco HubBislig City Hub,,71,0,71,82,71,36,18,11,9,0,0,11,9,by land,,,6,YES,0,,82,,,71.5,71.5
 1,Bislig City Hub,Surigao DC,Bislig City HubSurigao DC,,258,3.5,258,268,261.5,131,66,37,33,1,1,38,34,by land,,,12,NO,2.3999999999999773,,268,,,257.71,254.21
-1,Buenavista Hub,Surigao DC,Buenavista HubSurigao DC,,0,0,139,139,139,70,35,20,18,0,0,20,18,by land,,,12,NO,139,,139,,,,
-1,Surigao DC,Butuan Hub,Surigao DCButuan Hub,,0,0,0,117,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,117,,,,
-1,Surigao DC,Gingoog Hub,Surigao DCGingoog Hub,,200,5.5,0,200,5.5,3,2,0,0,2,1,2,1,by land,,,6,NO,0.7999999999999998,,200,,,200.46,194.96
+1,Buenavista Hub,Surigao DC,Buenavista HubSurigao DC,,0,0,139,139,139,70,35,20,18,0,0,20,18,by land,,,12,YES,0,,139,,,,
+1,Surigao DC,Butuan Hub,Surigao DCButuan Hub,,0,0,117,117,117,59,30,17,15,0,0,17,15,by land,,,6,YES,0,,117,,,,
+1,Surigao DC,Gingoog Hub,Surigao DCGingoog Hub,,200,5.5,200,200,205.5,103,52,29,25,2,1,31,26,by land,,,12,NO,0.8000000000000114,,200,,,200.46,194.96
 1,Bayugan Hub,Bislig City Hub,Bayugan HubBislig City Hub,,120,1.4,120,121,121.4,61,31,18,15,1,1,19,16,by land,,,12,YES,0,,121,,,111.15,109.75
 1,Cabadbaran Hub,Butuan Hub,Cabadbaran HubButuan Hub,,0,0,30,28,30,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,28,,,,
 1,Butuan Hub,Bayugan Hub,Butuan HubBayugan Hub,,0,0,41,39,41,21,11,6,6,0,0,6,6,by land,,,6,YES,0,,39,,,,
@@ -508,16 +508,16 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Tacloban Downtown Hub,Palo Hub,Tacloban Downtown HubPalo Hub,,0,0,8,7,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,Palo Hub,Tacloban Downtown Hub,Palo HubTacloban Downtown Hub,,0,0,8,7,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,Tacloban Downtown Hub,Tacloban DC,Tacloban Downtown HubTacloban DC,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
-1,Palo Hub,Hilongos Hub,Palo HubHilongos Hub,,0,0,0,134,0,0,0,0,0,0,0,0,0,by land,,,6,NO,134,,134,,,,
-1,Hilongos Hub,Palo Hub,Hilongos HubPalo Hub,,0,0,134,134,134,67,34,20,17,0,0,20,17,by land,,,12,NO,134,,134,,,,
-1,Tacloban DC,Ormoc Hub,Tacloban DCOrmoc Hub,,104,5.4,0,101,5.4,3,2,0,0,2,1,2,1,by land,,,6,NO,0.6000000000000005,,101,,,102.99,97.59
+1,Palo Hub,Hilongos Hub,Palo HubHilongos Hub,,0,0,134,134,134,67,34,20,17,0,0,20,17,by land,,,12,YES,0,,134,,,,
+1,Hilongos Hub,Palo Hub,Hilongos HubPalo Hub,,0,0,134,134,134,67,34,20,17,0,0,20,17,by land,,,12,YES,0,,134,,,,
+1,Tacloban DC,Ormoc Hub,Tacloban DCOrmoc Hub,,104,5.4,101,101,106.4,54,27,15,13,2,1,17,14,by land,,,6,NO,0.6000000000000085,,101,,,102.99,97.59
 1,Ormoc Hub,Palompon Hub,Ormoc HubPalompon Hub,,0,0,31,31,31,16,8,5,4,0,0,5,4,by land,,,6,YES,0,,31,,,,
 1,Palompon Hub,Ormoc Hub,Palompon HubOrmoc Hub,,0,0,31,31,31,16,8,5,4,0,0,5,4,by land,,,6,YES,0,,,,,,
 1,Ormoc Hub,Hilongos Hub,Ormoc HubHilongos Hub,,0,0,90,90,90,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,90,,,,
 1,Hilongos Hub,Ormoc Hub,Hilongos HubOrmoc Hub,,0,0,90,90,90,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,,,,,
 1,Palo Hub,Ormoc Hub,Palo HubOrmoc Hub,,0,0,98,98,98,49,25,14,13,0,0,14,13,by land,,,6,YES,0,,98,,,,
 1,Ormoc Hub,Palo Hub,Ormoc HubPalo Hub,,0,0,98,98,98,49,25,14,13,0,0,14,13,by land,,,6,YES,0,,,,,,
-1,Ormoc Hub,Tacloban DC,Ormoc HubTacloban DC,,104,4.8,0,101,4.8,3,2,0,0,1,1,1,1,by land,,,6,NO,0.6000000000000005,,101,,,103.11,98.31
+1,Ormoc Hub,Tacloban DC,Ormoc HubTacloban DC,,104,4.8,101,101,105.8,53,27,15,13,1,1,16,14,by land,,,6,NO,0.6000000000000085,,101,,,103.11,98.31
 1,Tacloban DC,San Juan Leyte Hub,Tacloban DCSan Juan Leyte Hub,,154,4,154,149,158,79,40,22,20,1,1,23,21,by land,,,12,NO,3.9000000000000057,,149,,,153.81,149.81
 1,San Juan Leyte Hub,Tacloban DC,San Juan Leyte HubTacloban DC,,154,7.9,154,149,161.9,81,41,22,20,2,2,24,22,by land,,,12,NO,3.9000000000000057,,149,,,153.82,145.92
 1,Tacloban DC,Carigara Hub,Tacloban DCCarigara Hub,,56,0,48,48,48,24,12,7,6,0,0,7,6,by land,,,6,YES,0,,48,,,48.3,48.3
@@ -526,8 +526,8 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Carigara Hub,Tacloban DC,Carigara HubTacloban DC,,56,0,48,48,48,24,12,7,6,0,0,7,6,by land,,,6,YES,0,,48,,,48.4,48.4
 1,Tacloban Downtown Hub,Naval Hub,Tacloban Downtown HubNaval Hub,,0,0,119,119,119,60,30,17,15,0,0,17,15,by land,,,12,YES,0,,119,,,,
 1,Naval Hub,Tacloban Downtown Hub,Naval HubTacloban Downtown Hub,,0,0,119,119,119,60,30,17,15,0,0,17,15,by land,,,12,YES,0,,119,,,,
-1,Ormoc Hub,Albuera Hub,Ormoc HubAlbuera Hub,,0,0,0,19,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,19,,,,
-1,Albuera Hub,Ormoc Hub,Albuera HubOrmoc Hub,,0,0,0,19,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,19,,,,
+1,Ormoc Hub,Albuera Hub,Ormoc HubAlbuera Hub,,0,0,19,19,19,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,19,,,,
+1,Albuera Hub,Ormoc Hub,Albuera HubOrmoc Hub,,0,0,19,19,19,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,19,,,,
 1,Tacloban DC,Abuyog Hub,Tacloban DCAbuyog Hub,,56,0,56,56,56,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,56,,,56.1,56.1
 1,Abuyog Hub,San Juan Leyte Hub,Abuyog HubSan Juan Leyte Hub,,107,3.9,97,107,100.9,51,26,14,13,1,1,15,14,by land,,,6,NO,4,,107,,,97.67,93.77
 1,San Juan Leyte Hub,Abuyog Hub,San Juan Leyte HubAbuyog Hub,,107,7.9,97,107,104.9,53,27,14,13,2,2,16,15,by land,,,6,NO,4,,107,,,97.67,89.77
@@ -538,14 +538,14 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Ormoc Hub,Carigara Hub,Ormoc HubCarigara Hub,,0,0,57,57,57,29,15,9,8,0,0,9,8,by land,,,6,YES,0,,,,,,
 1,Tacloban Downtown Hub,Carigara Hub,Tacloban Downtown HubCarigara Hub,,0,0,49,49,49,25,13,7,7,0,0,7,7,by land,,,6,YES,0,,49,,,,
 1,Carigara Hub,Tacloban Downtown Hub,Carigara HubTacloban Downtown Hub,,0,0,49,49,49,25,13,7,7,0,0,7,7,by land,,,6,YES,0,,,,,,
-1,Palo Hub,Naval Hub,Palo HubNaval Hub,,0,0,0,111,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,111,,,,
-1,Naval Hub,Palo Hub,Naval HubPalo Hub,,0,0,0,111,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
+1,Palo Hub,Naval Hub,Palo HubNaval Hub,,0,0,111,111,111,56,28,16,14,0,0,16,14,by land,,,6,YES,0,,111,,,,
+1,Naval Hub,Palo Hub,Naval HubPalo Hub,,0,0,111,111,111,56,28,16,14,0,0,16,14,by land,,,6,YES,0,,,,,,
 1,Palo Hub,Abuyog Hub,Palo HubAbuyog Hub,,0,0,49,49,49,25,13,7,7,0,0,7,7,by land,,,6,YES,0,,49,,,,
 1,Abuyog Hub,Palo Hub,Abuyog HubPalo Hub,,0,0,49,49,49,25,13,7,7,0,0,7,7,by land,,,6,YES,0,,,,,,
 1,Abuyog Hub,Hilongos Hub,Abuyog HubHilongos Hub,,0,0,84,84,84,42,21,12,11,0,0,12,11,by land,,,6,YES,0,,84,,,,
 1,Tacloban Downtown Hub,Tacloban Hub,Tacloban Downtown HubTacloban Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,Tacloban Hub,Tacloban Marasbaras Hub,Tacloban HubTacloban Marasbaras Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
-1,Tacloban Marasbaras Hub,Palo Hub,Tacloban Marasbaras HubPalo Hub,,0,0,0,5,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,5,,,,
+1,Tacloban Marasbaras Hub,Palo Hub,Tacloban Marasbaras HubPalo Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
 1,Tacloban DC,Tacloban Hub,Tacloban DCTacloban Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,Tacloban Marasbaras Hub,Tacloban Hub,Tacloban Marasbaras HubTacloban Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,Tacloban Hub,Tacloban DC,Tacloban HubTacloban DC,,0,0,4,2,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
@@ -553,7 +553,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Tacloban Marasbaras Hub,Tacloban DC,Tacloban Marasbaras HubTacloban DC,,0,0,4,4,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
 1,Tacloban Marasbaras Hub,Tacloban Downtown Hub,Tacloban Marasbaras HubTacloban Downtown Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,Tacloban Downtown Hub,Tacloban Marasbaras Hub,Tacloban Downtown HubTacloban Marasbaras Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
-1,Palo Hub,Tacloban Marasbaras Hub,Palo HubTacloban Marasbaras Hub,,0,0,0,5,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,5,,,,
+1,Palo Hub,Tacloban Marasbaras Hub,Palo HubTacloban Marasbaras Hub,,0,0,5,5,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
 1,Tacloban Hub,Tacloban Downtown Hub,Tacloban HubTacloban Downtown Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,Tacloban Hub,Abuyog Hub,Tacloban HubAbuyog Hub,,0,0,56,56,56,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,56,,,,
 1,Abuyog Hub,Tacloban Hub,Abuyog HubTacloban Hub,,0,0,56,56,56,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,,,,,
@@ -566,25 +566,25 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Tacloban DC,Borongan Hub,Tacloban DCBorongan Hub,,195,0,195,193,195,98,49,28,25,0,0,28,25,by land,,,12,NO,1.0999999999999943,,193,,,194.82,194.82
 1,Borongan Hub,Tacloban DC,Borongan HubTacloban DC,,195,1.1,195,193,196.1,99,50,28,25,1,1,29,26,by land,,,12,NO,1.0999999999999943,,193,,,194.88,193.78
 1,Ormoc Hub,Bantigue Hub,Ormoc HubBantigue Hub,,0,0,8,7,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
-1,Bantigue Hub,Albuera Hub,Bantigue HubAlbuera Hub,,0,0,0,12,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,12,,,,
-1,Albuera Hub,Bantigue Hub,Albuera HubBantigue Hub,,0,0,0,12,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,12,,,,
+1,Bantigue Hub,Albuera Hub,Bantigue HubAlbuera Hub,,0,0,12,12,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,12,,,,
+1,Albuera Hub,Bantigue Hub,Albuera HubBantigue Hub,,0,0,12,12,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,12,,,,
 1,Bantigue Hub,Ormoc Hub,Bantigue HubOrmoc Hub,,0,0,8,7,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,Tacloban Marasbaras Hub,Naval Hub,Tacloban Marasbaras HubNaval Hub,,0,0,117,117,117,59,30,17,15,0,0,17,15,by land,,,6,YES,0,,117,,,,
 1,Naval Hub,Tacloban Marasbaras Hub,Naval HubTacloban Marasbaras Hub,,0,0,117,117,117,59,30,17,15,0,0,17,15,by land,,,6,YES,0,,,,,,
 1,Tacloban Downtown Hub,Balangiga Hub,Tacloban Downtown HubBalangiga Hub,,0,0,92,79,92,46,23,14,12,0,0,14,12,by land,,,6,YES,0,,79,,,,
 1,Balangiga Hub,Tacloban Downtown Hub,Balangiga HubTacloban Downtown Hub,,0,0,92,79,92,46,23,14,12,0,0,14,12,by land,,,6,YES,0,,,,,,
-1,Tacloban DC,Sogod Hub,Tacloban DCSogod Hub,,118,9.5,0,118,9.5,5,3,0,0,2,2,2,2,by land,,,6,NO,117.2,,118,,,118.4,108.9
-1,Sogod Hub,Tacloban DC,Sogod HubTacloban DC,,118,8.7,118,118,126.7,64,32,17,15,2,2,19,17,by land,,,12,NO,117.2,,118,,,118.41,109.71
-1,Tacloban Marasbaras Hub,Borongan Hub,Tacloban Marasbaras HubBorongan Hub,,0,0,0,195,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,195,,,,
-1,Borongan Hub,Tacloban Marasbaras Hub,Borongan HubTacloban Marasbaras Hub,,0,0,0,195,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
-1,Tacloban Downtown Hub,Borongan Hub,Tacloban Downtown HubBorongan Hub,,0,0,0,193,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,193,,,,
-1,Borongan Hub,Tacloban Downtown Hub,Borongan HubTacloban Downtown Hub,,0,0,0,193,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
-1,Tacloban Hub,Borongan Hub,Tacloban HubBorongan Hub,,0,0,0,193,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,193,,,,
-1,Borongan Hub,Tacloban Hub,Borongan HubTacloban Hub,,0,0,0,193,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
-1,Tacloban Marasbaras Hub,Abuyog Hub,Tacloban Marasbaras HubAbuyog Hub,,0,0,0,54,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,54,,,,
-1,Abuyog Hub,Tacloban Marasbaras Hub,Abuyog HubTacloban Marasbaras Hub,,0,0,0,54,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
-1,Balangiga Hub,Borongan Hub,Balangiga HubBorongan Hub,,0,0,0,105,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,105,,,,
-1,Borongan Hub,Balangiga Hub,Borongan HubBalangiga Hub,,0,0,0,105,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
+1,Tacloban DC,Sogod Hub,Tacloban DCSogod Hub,,118,9.5,118,118,127.5,64,32,17,15,2,2,19,17,by land,,,12,NO,0.7999999999999972,,118,,,118.4,108.9
+1,Sogod Hub,Tacloban DC,Sogod HubTacloban DC,,118,8.7,118,118,126.7,64,32,17,15,2,2,19,17,by land,,,12,NO,0.7999999999999972,,118,,,118.41,109.71
+1,Tacloban Marasbaras Hub,Borongan Hub,Tacloban Marasbaras HubBorongan Hub,,0,0,195,195,195,98,49,28,25,0,0,28,25,by land,,,12,YES,0,,195,,,,
+1,Borongan Hub,Tacloban Marasbaras Hub,Borongan HubTacloban Marasbaras Hub,,0,0,195,195,195,98,49,28,25,0,0,28,25,by land,,,12,YES,0,,,,,,
+1,Tacloban Downtown Hub,Borongan Hub,Tacloban Downtown HubBorongan Hub,,0,0,193,193,193,97,49,28,25,0,0,28,25,by land,,,12,YES,0,,193,,,,
+1,Borongan Hub,Tacloban Downtown Hub,Borongan HubTacloban Downtown Hub,,0,0,193,193,193,97,49,28,25,0,0,28,25,by land,,,12,YES,0,,,,,,
+1,Tacloban Hub,Borongan Hub,Tacloban HubBorongan Hub,,0,0,193,193,193,97,49,28,25,0,0,28,25,by land,,,12,YES,0,,193,,,,
+1,Borongan Hub,Tacloban Hub,Borongan HubTacloban Hub,,0,0,193,193,193,97,49,28,25,0,0,28,25,by land,,,12,YES,0,,,,,,
+1,Tacloban Marasbaras Hub,Abuyog Hub,Tacloban Marasbaras HubAbuyog Hub,,0,0,54,54,54,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,54,,,,
+1,Abuyog Hub,Tacloban Marasbaras Hub,Abuyog HubTacloban Marasbaras Hub,,0,0,54,54,54,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,,,,,
+1,Balangiga Hub,Borongan Hub,Balangiga HubBorongan Hub,,0,0,105,105,105,53,27,15,14,0,0,15,14,by land,,,6,YES,0,,105,,,,
+1,Borongan Hub,Balangiga Hub,Borongan HubBalangiga Hub,,0,0,105,105,105,53,27,15,14,0,0,15,14,by land,,,6,YES,0,,,,,,
 1,Palo Hub,Tacloban Hub,Palo HubTacloban Hub,,0,0,7,5,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,5,,,,
 1,Tacloban Hub,Palo Hub,Tacloban HubPalo Hub,,0,0,7,5,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,,,,,
 1,Sogod Hub,San Juan Leyte Hub,Sogod HubSan Juan Leyte Hub,,0,0,52,0,52,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,#N/A (Did not find value 'Sogod HubSan Juan Leyte Hub' in XLOOKUP evaluation.),,,,
@@ -592,10 +592,10 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Hilongos Hub,Abuyog Hub,Hilongos HubAbuyog Hub,,0,0,84,84,84,42,21,12,11,0,0,12,11,by land,,,6,YES,0,,84,,,,
 1,Tacloban Hub,Carigara Hub,Tacloban HubCarigara Hub,,0,0,48,47,48,24,12,7,6,0,0,7,6,by land,,,6,YES,0,,47,,,,
 1,Carigara Hub,Tacloban Hub,Carigara HubTacloban Hub,,0,0,48,47,48,24,12,7,6,0,0,7,6,by land,,,6,YES,0,,,,,,
-1,Tacloban Downtown Hub,Guiuan Hub,Tacloban Downtown HubGuiuan Hub,,0,0,0,139,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,139,,,,
-1,Guiuan Hub,Tacloban Downtown Hub,Guiuan HubTacloban Downtown Hub,,0,0,0,139,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,,,,,
-1,Guiuan Hub,Tacloban DC,Guiuan HubTacloban DC,,141,2.3,0,140,2.3,2,1,0,0,1,1,1,1,by land,,,6,NO,2.3,,140,,,151.62,149.32
-1,Tacloban DC,Guiuan Hub,Tacloban DCGuiuan Hub,,141,0,0,140,0,0,0,0,0,0,0,0,0,by land,,,6,NO,2.3,,,,,149.88,149.88
+1,Tacloban Downtown Hub,Guiuan Hub,Tacloban Downtown HubGuiuan Hub,,0,0,139,139,139,70,35,20,18,0,0,20,18,by land,,,12,YES,0,,139,,,,
+1,Guiuan Hub,Tacloban Downtown Hub,Guiuan HubTacloban Downtown Hub,,0,0,139,139,139,70,35,20,18,0,0,20,18,by land,,,12,YES,0,,,,,,
+1,Guiuan Hub,Tacloban DC,Guiuan HubTacloban DC,,141,2.3,140,140,142.3,72,36,20,18,1,1,21,19,by land,,,12,NO,2.3000000000000114,,140,,,151.62,149.32
+1,Tacloban DC,Guiuan Hub,Tacloban DCGuiuan Hub,,141,0,140,140,140,70,35,20,18,0,0,20,18,by land,,,12,NO,2.3000000000000114,,,,,149.88,149.88
 1,Dipolog DC,Minaog Hub,Dipolog DCMinaog Hub,,0,0,7,0,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,#N/A (Did not find value 'Dipolog DCMinaog Hub' in XLOOKUP evaluation.),,,,
 1,Minaog Hub,Dipolog DC,Minaog HubDipolog DC,,0,0,7,0,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,#N/A (Did not find value 'Minaog HubDipolog DC' in XLOOKUP evaluation.),,,,
 1,Dipolog DC,Oroquieta Hub,Dipolog DCOroquieta Hub,,0,0,86,86,86,43,22,13,11,0,0,13,11,by land,,,6,YES,0,,86,,,,
@@ -858,12 +858,12 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,North Laoag Hub,Bacarra Hub,North Laoag HubBacarra Hub,,0,0,12,12,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,12,,,,
 1,Bacarra Hub,Bangui Hub,Bacarra HubBangui Hub,,0,0,51,51,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,51,,,,
 1,Bangui Hub,Cagayan DC,Bangui HubCagayan DC,,0,0,252,252,252,126,63,36,32,0,0,36,32,by land,,,12,YES,0,,252,,,,
-1,Cagayan DC,Laoag Hub,Cagayan DCLaoag Hub,,0,0,0,317,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,317,,,,
+1,Cagayan DC,Laoag Hub,Cagayan DCLaoag Hub,,0,0,317,317,317,159,80,46,40,0,0,46,40,by land,,,12,YES,0,,317,,,,
 1,Laoag Hub,San Nicolas Hub,Laoag HubSan Nicolas Hub,,0,0,16,16,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,16,,,,
 1,San Nicolas Hub,Badoc Hub,San Nicolas HubBadoc Hub,,0,0,20,20,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,20,,,,
 1,Badoc Hub,San Nicolas Hub,Badoc HubSan Nicolas Hub,,0,0,20,20,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,20,,,,
 1,San Nicolas Hub,Laoag Hub,San Nicolas HubLaoag Hub,,0,0,16,16,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,16,,,,
-1,Laoag Hub,Cagayan DC,Laoag HubCagayan DC,,0,0,0,317,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,317,,,,
+1,Laoag Hub,Cagayan DC,Laoag HubCagayan DC,,0,0,317,317,317,159,80,46,40,0,0,46,40,by land,,,12,YES,0,,317,,,,
 1,Cagayan DC,Amulung Hub,Cagayan DCAmulung Hub,,0,0,39,39,39,20,10,6,5,0,0,6,5,by land,,,6,YES,0,,39,,,,
 1,Amulung Hub,Lallo Hub,Amulung HubLallo Hub,,0,0,51,51,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,51,,,,
 1,Lallo Hub,Aparri Hub,Lallo HubAparri Hub,,0,0,20,24,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,24,,,,
@@ -1004,7 +1004,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Bombon Hub,Camarines Sur DC,Bombon HubCamarines Sur DC,,0,0,13,11,13,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,11,,,,
 1,Naga Hub,Pequena Hub,Naga HubPequena Hub,,0,0,3,2,3,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Pequena Hub,Bombon Hub,Pequena HubBombon Hub,,0,0,11,10,11,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
-1,Camarines Sur DC,Pequena Hub,Camarines Sur DCPequena Hub,,0,0,0,2,0,0,0,0,0,0,0,0,0,by land,,,6,NO,2,,2,,,,
+1,Camarines Sur DC,Pequena Hub,Camarines Sur DCPequena Hub,,0,0,2,2,2,1,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Pequena Hub,Pili Hub,Pequena HubPili Hub,,0,0,14,13,14,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,13,,,,
 1,Pili Hub,Camarines Sur DC,Pili HubCamarines Sur DC,,0,0,16,15,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
 1,Camarines Sur DC,Pili Hub,Camarines Sur DCPili Hub,,0,0,16,15,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
@@ -1024,7 +1024,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Labo Hub,Jose Panganiban,Labo HubJose Panganiban,,0,0,24,0,24,12,6,4,3,0,0,4,3,by land,,,6,,,,#N/A (Did not find value 'Labo HubJose Panganiban' in XLOOKUP evaluation.),,,,
 1,Jose Panganiban,Camarines Sur DC,Jose PanganibanCamarines Sur DC,,0,0,133,0,133,67,34,19,17,0,0,19,17,by land,,,12,,,,#N/A (Did not find value 'Jose PanganibanCamarines Sur DC' in XLOOKUP evaluation.),,,,
 1,Camarines Sur DC,Goa Hub,Camarines Sur DCGoa Hub,,0,0,46,52,46,23,12,7,6,0,0,7,6,by land,,,6,YES,0,,52,,,,
-1,Goa Hub,Caramoan Hub,Goa HubCaramoan Hub,,0,0,0,83,0,0,0,0,0,0,0,0,0,by land,,,6,,,,83,,,,
+1,Goa Hub,Caramoan Hub,Goa HubCaramoan Hub,,0,0,83,83,83,42,21,12,11,0,0,12,11,by land,,,6,,,,83,,,,
 1,Caramoan Hub,Camarines Sur DC,Caramoan HubCamarines Sur DC,,0,0,147,134,147,74,37,21,19,0,0,21,19,by land,,,12,YES,0,,134,,,,
 1,Isabela DC,Alicia Hub,Isabela DCAlicia Hub,,0,0,4,2,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Alicia Hub,Ramon Hub,Alicia HubRamon Hub,,0,0,25,26,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,26,,,,
@@ -1033,33 +1033,33 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Ramon Hub,Alicia Hub,Ramon HubAlicia Hub,,0,0,25,26,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,26,,,,
 1,Alicia Hub,Isabela DC,Alicia HubIsabela DC,,0,0,4,2,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Isabela DC,Echague Hub,Isabela DCEchague Hub,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
-1,Echague Hub,Santiago Hub,Echague HubSantiago Hub,,0,0,0,12,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,12,,,,
-1,Santiago Hub,Echague Hub,Santiago HubEchague Hub,,0,0,0,12,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,12,,,,
+1,Echague Hub,Santiago Hub,Echague HubSantiago Hub,,0,0,12,12,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,12,,,,
+1,Santiago Hub,Echague Hub,Santiago HubEchague Hub,,0,0,12,12,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,12,,,,
 1,Echague Hub,Isabela DC,Echague HubIsabela DC,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
 1,Isabela DC,Cabarroguis Hub,Isabela DCCabarroguis Hub,,0,0,40,41,40,20,10,6,5,0,0,6,5,by land,,,6,YES,0,,41,,,,
-1,Cabarroguis Hub,Maddela Hub,Cabarroguis HubMaddela Hub,,0,0,0,29,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,29,,,,
+1,Cabarroguis Hub,Maddela Hub,Cabarroguis HubMaddela Hub,,0,0,29,29,29,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,29,,,,
 1,Maddela Hub,Casiguran Hub,Maddela HubCasiguran Hub,,0,0,117,115,117,59,30,17,15,0,0,17,15,by land,,,6,YES,0,,115,,,,
 1,Casiguran Hub,Maddela Hub,Casiguran HubMaddela Hub,,0,0,117,115,117,59,30,17,15,0,0,17,15,by land,,,6,YES,0,,115,,,,
-1,Maddela Hub,Cabarroguis Hub,Maddela HubCabarroguis Hub,,0,0,0,29,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,29,,,,
+1,Maddela Hub,Cabarroguis Hub,Maddela HubCabarroguis Hub,,0,0,29,29,29,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,29,,,,
 1,Cabarroguis Hub,Isabela DC,Cabarroguis HubIsabela DC,,0,0,40,40,40,20,10,6,5,0,0,6,5,by land,,,6,YES,0,,40,,,,
-1,Isabela DC,Cauayan Hub,Isabela DCCauayan Hub,,0,0,0,25,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,25,,,,
+1,Isabela DC,Cauayan Hub,Isabela DCCauayan Hub,,0,0,25,25,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,25,,,,
 1,Cauayan Hub,Benito Soliven Hub,Cauayan HubBenito Soliven Hub,,0,0,24,24,24,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,24,,,,
-1,Benito Soliven Hub,Ilagan Hub,Benito Soliven HubIlagan Hub,,0,0,0,22,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,22,,,,
-1,Ilagan Hub,Benito Soliven Hub,Ilagan HubBenito Soliven Hub,,0,0,0,22,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,22,,,,
+1,Benito Soliven Hub,Ilagan Hub,Benito Soliven HubIlagan Hub,,0,0,22,22,22,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,22,,,,
+1,Ilagan Hub,Benito Soliven Hub,Ilagan HubBenito Soliven Hub,,0,0,22,22,22,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,22,,,,
 1,Benito Soliven Hub,Cauayan Hub,Benito Soliven HubCauayan Hub,,0,0,24,23,24,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,23,,,,
-1,Cauayan Hub,Isabela DC,Cauayan HubIsabela DC,,0,0,0,25,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,25,,,,
+1,Cauayan Hub,Isabela DC,Cauayan HubIsabela DC,,0,0,25,25,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,25,,,,
 1,Isabela DC,Cordon Hub,Isabela DCCordon Hub,,0,0,35,33,35,18,9,5,5,0,0,5,5,by land,,,6,YES,0,,33,,,,
 1,Cordon Hub,Lamut Hub,Cordon HubLamut Hub,,0,0,45,46,45,23,12,7,6,0,0,7,6,by land,,,6,YES,0,,46,,,,
-1,Lamut Hub,Solano Hub,Lamut HubSolano Hub,,0,0,20,20,20,10,5,4,3,0,0,4,3,by land,,,6,NO,20,,20,,,,
-1,Solano Hub,Lamut Hub,Solano HubLamut Hub,,0,0,0,20,0,0,0,0,0,0,0,0,0,by land,,,6,NO,20,,20,,,,
+1,Lamut Hub,Solano Hub,Lamut HubSolano Hub,,0,0,20,20,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,20,,,,
+1,Solano Hub,Lamut Hub,Solano HubLamut Hub,,0,0,20,20,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,20,,,,
 1,Lamut Hub,Cordon Hub,Lamut HubCordon Hub,,0,0,45,46,45,23,12,7,6,0,0,7,6,by land,,,6,YES,0,,46,,,,
 1,Cordon Hub,Isabela DC,Cordon HubIsabela DC,,0,0,35,33,35,18,9,5,5,0,0,5,5,by land,,,6,YES,0,,33,,,,
-1,Isabela DC,Bayombong Hub,Isabela DCBayombong Hub,,89,5,89,88,94,47,24,13,12,1,1,14,13,by land,,,6,NO,91.2,,88,,108,89.23,84.23
-1,Bayombong Hub,Bambang Hub,Bayombong HubBambang Hub,,0,0,11,11,11,6,3,2,2,0,0,2,2,by land,,,6,NO,11,,11,,,,
+1,Isabela DC,Bayombong Hub,Isabela DCBayombong Hub,,89,5,89,88,94,47,24,13,12,1,1,14,13,by land,,,6,NO,3.200000000000003,,88,,108,89.23,84.23
+1,Bayombong Hub,Bambang Hub,Bayombong HubBambang Hub,,0,0,11,11,11,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,11,,,,
 1,Bambang Hub,Aritao Hub,Bambang HubAritao Hub,,0,0,15,15,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
 1,Aritao Hub,Bambang Hub,Aritao HubBambang Hub,,0,0,15,15,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
-1,Bambang Hub,Bayombong Hub,Bambang HubBayombong Hub,,0,0,0,11,0,0,0,0,0,0,0,0,0,by land,,,6,NO,11,,11,,,,
-1,Bayombong Hub,Isabela DC,Bayombong HubIsabela DC,,89,2.8,0,88,2.8,2,1,0,0,1,1,1,1,by land,,,6,NO,91.2,,88,,108,89.24,86.44
+1,Bambang Hub,Bayombong Hub,Bambang HubBayombong Hub,,0,0,11,11,11,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,11,,,,
+1,Bayombong Hub,Isabela DC,Bayombong HubIsabela DC,,89,2.8,88,88,90.8,46,23,13,11,1,1,14,12,by land,,,6,NO,3.200000000000003,,88,,108,89.24,86.44
 1,Isabela DC,Isabela - Aurora Hub,Isabela DCIsabela - Aurora Hub,,0,0,32,32,32,16,8,5,4,0,0,5,4,by land,,,6,YES,0,,32,,,,
 1,Isabela - Aurora Hub,Isabela-Roxas Hub,Isabela - Aurora HubIsabela-Roxas Hub,,0,0,12,12,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,12,,,,
 1,Isabela-Roxas Hub,Mallig Hub,Isabela-Roxas HubMallig Hub,,0,0,15,15,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
@@ -1194,18 +1194,18 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,OP Minalabac CamSur Hub,Camarines Sur DC,OP Minalabac CamSur HubCamarines Sur DC,,0,0,8.5,6,8.5,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,6,,,,
 1,OP Minalabac CamSur Hub,OP San Fernando Naga Hub,OP Minalabac CamSur HubOP San Fernando Naga Hub,,0,0,11,8,11,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,8,,,,
 1,OP San Fernando Naga Hub,OP Minalabac CamSur Hub,OP San Fernando Naga HubOP Minalabac CamSur Hub,,0,0,11,8,11,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,8,,,,
-1,Ilocos Sur-Santa Lucia Hub,Candon Hub,Ilocos Sur-Santa Lucia HubCandon Hub,,0,0,0,10,0,0,0,0,0,0,0,0,0,by land,,,6,NO,10,,10,,,,
-1,Ilocos Sur-Santa Maria Hub,La Paz Abra Hub,Ilocos Sur-Santa Maria HubLa Paz Abra Hub,,0,0,0,53,0,0,0,0,0,0,0,0,0,by land,,,6,NO,53,,53,,,,
+1,Ilocos Sur-Santa Lucia Hub,Candon Hub,Ilocos Sur-Santa Lucia HubCandon Hub,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
+1,Ilocos Sur-Santa Maria Hub,La Paz Abra Hub,Ilocos Sur-Santa Maria HubLa Paz Abra Hub,,0,0,53,53,53,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,53,,,,
 1,Candon Hub,Bangued Hub,Candon HubBangued Hub,,0,0,63,63,63,32,16,9,8,0,0,9,8,by land,,,6,YES,0,,63,,,,
 1,Pangasinan DC,La Paz Abra Hub,Pangasinan DCLa Paz Abra Hub,,0,0,254,254,254,127,64,37,32,0,0,37,32,by land,,,12,YES,0,,254,,,,
 1,Calbayog DC,OP Motiong Western Samar Hub,Calbayog DCOP Motiong Western Samar Hub,,87.9,4.3,88,87,92.3,47,24,13,11,1,1,14,12,by land,,,6,NO,1,,87,,,86.87,82.57
-1,OP Motiong Western Samar Hub,OP Calbiga Western Samar Hub,OP Motiong Western Samar HubOP Calbiga Western Samar Hub,,0,0,0,28,0,0,0,0,0,0,0,0,0,by land,,,6,NO,28,,28,,,,
-1,Pangasinan DC,OP Pagdaraoan La Union Hub,Pangasinan DCOP Pagdaraoan La Union Hub,,0,0,0,103,0,0,0,0,0,0,0,0,0,by land,,,6,NO,103,,103,,,,
-1,OP Pagdaraoan La Union Hub,OP San Juan La Union Hub,OP Pagdaraoan La Union HubOP San Juan La Union Hub,,0,0,0,8,0,0,0,0,0,0,0,0,0,by land,,,6,,,,8,,,,
+1,OP Motiong Western Samar Hub,OP Calbiga Western Samar Hub,OP Motiong Western Samar HubOP Calbiga Western Samar Hub,,0,0,28,28,28,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,28,,,,
+1,Pangasinan DC,OP Pagdaraoan La Union Hub,Pangasinan DCOP Pagdaraoan La Union Hub,,0,0,103,103,103,52,26,15,13,0,0,15,13,by land,,,6,YES,0,,103,,,,
+1,OP Pagdaraoan La Union Hub,OP San Juan La Union Hub,OP Pagdaraoan La Union HubOP San Juan La Union Hub,,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,,,,8,,,,
 1,OP San Juan La Union Hub,OP Bacnotan La Union Hub,OP San Juan La Union HubOP Bacnotan La Union Hub,,0,0,7,6,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,6,,,,
-1,OP Bacnotan La Union Hub,Candon Hub,OP Bacnotan La Union HubCandon Hub,,0,0,0,65,0,0,0,0,0,0,0,0,0,by land,,,6,,,,65,,,,
+1,OP Bacnotan La Union Hub,Candon Hub,OP Bacnotan La Union HubCandon Hub,,0,0,65,65,65,33,17,10,9,0,0,10,9,by land,,,6,,,,65,,,,
 1,Dolores-Abra Hub,Ilocos Sur-Santa Maria Hub,Dolores-Abra HubIlocos Sur-Santa Maria Hub,,0,0,54,53,54,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,53,,,,
-1,Bangued Hub,Ilocos Sur-Santa Lucia Hub,Bangued HubIlocos Sur-Santa Lucia Hub,,0,0,0,72,0,0,0,0,0,0,0,0,0,by land,,,6,NO,72,,72,,,,
+1,Bangued Hub,Ilocos Sur-Santa Lucia Hub,Bangued HubIlocos Sur-Santa Lucia Hub,,0,0,72,72,72,36,18,11,9,0,0,11,9,by land,,,6,YES,0,,72,,,,
 1,Gingoog Hub,Butuan Ambago Hub,Gingoog HubButuan Ambago Hub,,76,2.6,76,75,78.6,40,20,11,10,1,1,12,11,by land,,,6,NO,0.9000000000000057,,75,,,74.95,72.35
 1,Butuan Ambago Hub,Butuan Ampayon Hub,Butuan Ambago HubButuan Ampayon Hub,,0,0,13,12,13,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,12,,,,
 1,Surigao DC,Bislig City Hub,Surigao DCBislig City Hub,,258,5.9,258,268,263.9,132,66,37,33,2,1,39,34,by land,,,12,NO,2.3999999999999773,,268,,,258.05,252.15
@@ -1227,7 +1227,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Solano Hub,Bambang Hub,Solano HubBambang Hub,,0,0,20,19,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,19,,,,
 1,Ilagan Hub,Isabela DC,Ilagan HubIsabela DC,,0,0,50,50,50,25,13,8,7,0,0,8,7,by land,,,6,YES,0,,50,,,,
 1,Cotabato Hub,Cotabato Heights Hub,Cotabato HubCotabato Heights Hub,,0,0,4,1,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,1,,,,
-1,CDO DC,CDO Macasandig Hub,CDO DCCDO Macasandig Hub,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,NO,7,,7,,,,
+1,CDO DC,CDO Macasandig Hub,CDO DCCDO Macasandig Hub,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,Sierra Bullones Hub,Bohol DC,Sierra Bullones HubBohol DC,,0,0,42,44,42,21,11,6,6,0,0,6,6,by land,,,6,YES,0,,44,,,,
 1,Bohol DC,Sierra Bullones Hub,Bohol DCSierra Bullones Hub,,0,0,42,44,42,21,11,6,6,0,0,6,6,by land,,,6,YES,0,,44,,,,
 1,Carmen Hub,Calape Hub,Carmen HubCalape Hub,,0,0,55,47,55,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,47,,,,
@@ -1259,7 +1259,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Pangasinan DC,Rosales Hub,Pangasinan DCRosales Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
 1,Isabela DC,Ilagan Hub,Isabela DCIlagan Hub,,0,0,50,50,50,25,13,8,7,0,0,8,7,by land,,,6,YES,0,,50,,,,
 1,Isabela-Roxas Hub,Isabela DC,Isabela-Roxas HubIsabela DC,,0,0,44,44,44,22,11,7,6,0,0,7,6,by land,,,6,YES,0,,44,,,,
-1,Dipolog DC,Dipolog Hub,Dipolog DCDipolog Hub,,0,0,0,2,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,2,,,,
+1,Dipolog DC,Dipolog Hub,Dipolog DCDipolog Hub,,0,0,2,2,2,1,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Tanjay Hub,Dumaguete Hub,Tanjay HubDumaguete Hub,,0,0,50,47,50,25,13,8,7,0,0,8,7,by land,,,6,YES,0,,47,,,,
 1,Talibon Hub,Guindulman Hub,Talibon HubGuindulman Hub,,0,0,61,61,61,31,16,9,8,0,0,9,8,by land,,,6,YES,0,,61,,,,
 1,OP Tabogon Cebu Hub,OP Bantayan Cebu Hub,OP Tabogon Cebu HubOP Bantayan Cebu Hub,,0,0,53,54,53,27,14,8,7,0,0,8,7,by sea,,,6,YES,0,,54,,,,
@@ -1269,7 +1269,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Butuan Ambago Hub,Butuan Hub,Butuan Ambago HubButuan Hub,,0,0,13,11,13,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,11,,,,
 1,Tacloban DC,Bantigue Hub,Tacloban DCBantigue Hub,,107,5.4,107,107,112.4,57,29,16,14,2,1,18,15,by land,,,6,NO,0.8000000000000114,,107,,,107.1,101.7
 1,Tacurong Hub,Isulan Hub,Tacurong HubIsulan Hub,,34,0,15,14,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,14.6,14.6
-1,Butuan Hub,Butuan Ampayon Hub,Butuan HubButuan Ampayon Hub,,0,0,9,9,9,5,3,2,2,0,0,2,2,by land,,,6,NO,9,,9,,,,
+1,Butuan Hub,Butuan Ampayon Hub,Butuan HubButuan Ampayon Hub,,0,0,9,9,9,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,9,,,,
 1,Bislig City Hub,San Francisco Hub,Bislig City HubSan Francisco Hub,,71,0,71,82,71,36,18,11,9,0,0,11,9,by land,,,6,YES,0,,82,,,71.1,71.1
 1,Polomolok Hub,Surallah Hub,Polomolok HubSurallah Hub,,0,0,65,66,65,33,17,10,9,0,0,10,9,by land,,,6,YES,0,,66,,,,
 1,CDO DC,Jasaan Hub,CDO DCJasaan Hub,,0,0,34,34,34,17,9,5,5,0,0,5,5,by land,,,6,YES,0,,34,,,,
@@ -1716,7 +1716,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Butuan Hub,Mainit Hub,Butuan HubMainit Hub,,0,0,88,86,88,44,22,13,11,0,0,13,11,by land,,,6,YES,0,,86,,,,
 1,Mainit Hub,Butuan Hub,Mainit HubButuan Hub,,0,0,88,86,88,44,22,13,11,0,0,13,11,by land,,,6,YES,0,,,,,,
 1,Butuan Hub,Cabadbaran Hub,Butuan HubCabadbaran Hub,,0,0,30,28,30,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,28,,,,
-1,Butuan Ampayon Hub,Cabadbaran Hub,Butuan Ampayon HubCabadbaran Hub,,0,0,22,22,22,11,6,4,3,0,0,4,3,by land,,,6,NO,22,,22,,,,
+1,Butuan Ampayon Hub,Cabadbaran Hub,Butuan Ampayon HubCabadbaran Hub,,0,0,22,22,22,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,22,,,,
 1,Cantilan Hub,Surigao City Downtown Hub,Cantilan HubSurigao City Downtown Hub,,116,5.1,116,116,121.1,61,31,17,15,2,1,19,16,by land,,,12,NO,1.8999999999999915,,116,,,115.77,110.67
 1,Tandag Hub,Surigao City Downtown Hub,Tandag HubSurigao City Downtown Hub,,0,0,182,182,182,91,46,26,23,0,0,26,23,by land,,,12,YES,0,,182,,,,
 1,Surigao City Downtown Hub,Tandag Hub,Surigao City Downtown HubTandag Hub,,0,0,182,182,182,91,46,26,23,0,0,26,23,by land,,,12,YES,0,,,,,,
@@ -1725,7 +1725,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Pantukan Hub,Lupon Hub,Pantukan HubLupon Hub,,0,0,33,33,33,17,9,5,5,0,0,5,5,by land,,,6,YES,0,,33,,,,
 1,Lupon Hub,Pantukan Hub,Lupon HubPantukan Hub,,0,0,33,33,33,17,9,5,5,0,0,5,5,by land,,,6,YES,0,,33,,,,
 1,Mainit Hub,Buenavista Hub,Mainit HubBuenavista Hub,,0,0,107,103,107,54,27,16,14,0,0,16,14,by land,,,6,YES,0,,103,,,,
-1,Mainit Hub,Surigao City Downtown Hub,Mainit HubSurigao City Downtown Hub,,0,0,44,44,44,22,11,7,6,0,0,7,6,by land,,,6,NO,44,,44,,,,
+1,Mainit Hub,Surigao City Downtown Hub,Mainit HubSurigao City Downtown Hub,,0,0,44,44,44,22,11,7,6,0,0,7,6,by land,,,6,YES,0,,44,,,,
 1,Buguias Hub,Kapangan Hub,Buguias HubKapangan Hub,,91,18.6,91,91,109.6,55,28,13,12,4,4,17,16,by land,,,6,NO,14.800000000000011,,91,,,92.12,73.52
 1,Kapangan Hub,Buguias Hub,Kapangan HubBuguias Hub,,91,33.4,91,91,124.4,63,32,13,12,7,6,20,18,by land,,,12,NO,14.800000000000011,,91,,,92.12,58.72
 1,Kapangan Hub,Bauko Hub,Kapangan HubBauko Hub,,119,40.9,119,124,159.9,80,40,17,15,9,7,26,22,by land,,,12,NO,9.700000000000017,,124,,,124.89,83.99
@@ -1745,7 +1745,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Camalig Hub,Daraga Hub,Camalig HubDaraga Hub,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,Basud Hub,Sipocot Hub,Basud HubSipocot Hub,,0,0,45,45,45,23,12,7,6,0,0,7,6,by land,,,6,YES,0,,45,,,,
 1,Pili Hub,Pequena Hub,Pili HubPequena Hub,,0,0,14,13,14,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,13,,,,
-1,Pequena Hub,Camarines Sur DC,Pequena HubCamarines Sur DC,,0,0,2,2,2,1,1,1,1,0,0,1,1,by land,,,6,NO,2,,2,,,,
+1,Pequena Hub,Camarines Sur DC,Pequena HubCamarines Sur DC,,0,0,2,2,2,1,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Ibajay Hub,New Culasi Hub,Ibajay HubNew Culasi Hub,,0,0,55,0,55,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,#N/A (Did not find value 'Ibajay HubNew Culasi Hub' in XLOOKUP evaluation.),,,,
 1,New Culasi Hub,Ibajay Hub,New Culasi HubIbajay Hub,,0,0,55,0,55,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,#N/A (Did not find value 'New Culasi HubIbajay Hub' in XLOOKUP evaluation.),,,,
 1,New Culasi Hub,Bugasong Hub,New Culasi HubBugasong Hub,,0,0,49,0,49,25,13,7,7,0,0,7,7,by land,,,6,YES,0,,#N/A (Did not find value 'New Culasi HubBugasong Hub' in XLOOKUP evaluation.),,,,
@@ -1890,7 +1890,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Cadiz Hub,Talisay Hub,Cadiz HubTalisay Hub,,0,0,55,55,55,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,55,,,,
 1,Talisay Hub,Victorias City Hub,Talisay HubVictorias City Hub,,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,8,,,,
 1,Victorias City Hub,Talisay Hub,Victorias City HubTalisay Hub,,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,8,,,,
-1,Ilocos Sur-Santa Lucia Hub,Bangued Hub,Ilocos Sur-Santa Lucia HubBangued Hub,,0,0,72,73,72,36,18,11,9,0,0,11,9,by land,,,6,NO,72,,73,,,,
+1,Ilocos Sur-Santa Lucia Hub,Bangued Hub,Ilocos Sur-Santa Lucia HubBangued Hub,,0,0,72,73,72,36,18,11,9,0,0,11,9,by land,,,6,YES,0,,73,,,,
 1,OP Calbiga Western Samar Hub,Calbayog DC,OP Calbiga Western Samar HubCalbayog DC,,115,3.3,115,115,118.3,60,30,17,15,1,1,18,16,by land,,,6,NO,1,,115,,,115.96,112.66
 1,Calbayog DC,OP Calbiga Western Samar Hub,Calbayog DCOP Calbiga Western Samar Hub,,115,4.3,115,115,119.3,60,30,17,15,1,1,18,16,by land,,,12,NO,1,,115,,,114.87,110.57
 1,Catbalogan South Hub,Dolores Hub,Catbalogan South HubDolores Hub,,0,0,106,104,106,53,27,16,14,0,0,16,14,by land,,,6,YES,0,,104,,,,
@@ -1930,7 +1930,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Himamaylan Hub,Pahanocoy Hub,Himamaylan HubPahanocoy Hub,,0,0,82,82,82,41,21,12,11,0,0,12,11,by land,,,6,YES,0,,82,,,,
 1,Victorias City Hub,Sagay Hub,Victorias City HubSagay Hub,,0,0,66,66,66,33,17,10,9,0,0,10,9,by land,,,6,YES,0,,66,,,,
 1,Sagay Hub,Victorias City Hub,Sagay HubVictorias City Hub,,0,0,66,66,66,33,17,10,9,0,0,10,9,by land,,,6,YES,0,,66,,,,
-1,OP Calbiga Western Samar Hub,OP Motiong Western Samar Hub,OP Calbiga Western Samar HubOP Motiong Western Samar Hub,,0,0,28,28,28,14,7,5,4,0,0,5,4,by land,,,6,NO,28,,28,,,,
+1,OP Calbiga Western Samar Hub,OP Motiong Western Samar Hub,OP Calbiga Western Samar HubOP Motiong Western Samar Hub,,0,0,28,28,28,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,28,,,,
 1,OP Motiong Western Samar Hub,Calbayog DC,OP Motiong Western Samar HubCalbayog DC,,87.9,3.3,88,88,91.3,46,23,13,11,1,1,14,12,by land,,,6,NO,1,,87,,,87.96,84.66
 1,Gensan Mabuhay Hub,Alabel Hub,Gensan Mabuhay HubAlabel Hub,,0,0,25,0,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,23,,,,
 1,Alabel Hub,Gensan Mabuhay Hub,Alabel HubGensan Mabuhay Hub,,0,0,25,0,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,#N/A (Did not find value 'Alabel HubGensan Mabuhay Hub' in XLOOKUP evaluation.),,,,
@@ -2023,7 +2023,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Bangkal Hub,Davao Calinan Hub,Bangkal HubDavao Calinan Hub,,0,0,22,22,22,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,22,,,,
 1,Davao Juna Hub,Davao Buhangin Hub,Davao Juna HubDavao Buhangin Hub,,0,0,16,14,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,14,,,,
 1,Davao Dumoy Hub,Bangkal Hub,Davao Dumoy HubBangkal Hub,,0,0,6,7,6,3,2,1,1,0,0,1,1,by land,,,6,,,,7,,,,
-1,Dipolog Hub,Dipolog DC,Dipolog HubDipolog DC,,0,0,0,2,0,0,0,0,0,0,0,0,0,by land,,,6,YES,0,,2,,,,
+1,Dipolog Hub,Dipolog DC,Dipolog HubDipolog DC,,0,0,2,2,2,1,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Bohol DC,Panglao Hub,Bohol DCPanglao Hub,,0,0,136,125,136,68,34,20,17,0,0,20,17,by land,,,12,YES,0,,125,,,,
 1,OP Bantayan Cebu Hub,Bogo Hub,OP Bantayan Cebu HubBogo Hub,,0,0,25,41,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,41,,,,
 1,Leganes Hub,Iloilo DC,Leganes HubIloilo DC,,0,0,2,2,2,1,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
@@ -3405,7 +3405,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Candon Hub,Bantay Hub,Candon HubBantay Hub,,0,0,57,57,57,29,15,9,8,0,0,9,8,by land,,,6,YES,0,,57,,,,
 1,Candon Hub,Dolores-Abra Hub,Candon HubDolores-Abra Hub,,0,0,77,76,77,39,20,11,10,0,0,11,10,by land,,,6,YES,0,,76,,,,
 1,Candon Hub,Ilocos Sur Hub,Candon HubIlocos Sur Hub,,0,0,61,61,61,31,16,9,8,0,0,9,8,by land,,,6,YES,0,,61,,,,
-1,Candon Hub,Ilocos Sur-Santa Lucia Hub,Candon HubIlocos Sur-Santa Lucia Hub,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,NO,10,,10,,,,
+1,Candon Hub,Ilocos Sur-Santa Lucia Hub,Candon HubIlocos Sur-Santa Lucia Hub,,0,0,10,10,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,10,,,,
 1,Candon Hub,La Paz Abra Hub,Candon HubLa Paz Abra Hub,,0,0,77,77,77,39,20,11,10,0,0,11,10,by land,,,6,YES,0,,77,,,,
 1,Candon Hub,San Nicolas Hub,Candon HubSan Nicolas Hub,,0,0,125,123,125,63,32,18,16,0,0,18,16,by land,,,12,,,,123,,,,
 1,Catanduanes Hub,Virac Hub,Catanduanes HubVirac Hub,,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
@@ -3507,7 +3507,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,La Paz Abra Hub,Abra-Bucay Hub,La Paz Abra HubAbra-Bucay Hub,,0,0,29,29,29,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,29,,,,
 1,La Paz Abra Hub,Candon Hub,La Paz Abra HubCandon Hub,,0,0,77,77,77,39,20,11,10,0,0,11,10,by land,,,6,YES,0,,77,,,,
 1,La Paz Abra Hub,Ilocos Sur-Santa Lucia Hub,La Paz Abra HubIlocos Sur-Santa Lucia Hub,,0,0,86,85,86,43,22,13,11,0,0,13,11,by land,,,6,YES,0,,85,,,,
-1,La Paz Abra Hub,Ilocos Sur-Santa Maria Hub,La Paz Abra HubIlocos Sur-Santa Maria Hub,,0,0,53,53,53,27,14,8,7,0,0,8,7,by land,,,6,NO,53,,53,,,,
+1,La Paz Abra Hub,Ilocos Sur-Santa Maria Hub,La Paz Abra HubIlocos Sur-Santa Maria Hub,,0,0,53,53,53,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,53,,,,
 1,La Paz Abra Hub,Narvacan Hub,La Paz Abra HubNarvacan Hub,,0,0,45,45,45,23,12,7,6,0,0,7,6,by land,,,6,YES,0,,45,,,,
 1,La Paz Abra Hub,Tagudin Hub,La Paz Abra HubTagudin Hub,,0,0,103,102,103,52,26,15,13,0,0,15,13,by land,,,6,YES,0,,102,,,,
 1,La Trinidad-Pico Hub,Baguio Bakakeng Hub,La Trinidad-Pico HubBaguio Bakakeng Hub,,0,0,12,11,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,11,,,,
@@ -3739,7 +3739,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,OP Burauen Leyte Hub,OP Dagami Leyte Hub,OP Burauen Leyte HubOP Dagami Leyte Hub,,0,0,15,0,15,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
 1,OP Caba La Union Hub,OP Bauang La Union Hub,OP Caba La Union HubOP Bauang La Union Hub,,0,0,8,6,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,6,,,,
 1,OP Bauang La Union Hub,OP Caba La Union Hub,OP Bauang La Union HubOP Caba La Union Hub,,0,0,8,6,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,6,,,,
-1,OP Pagdaraoan La Union Hub,Pangasinan DC,OP Pagdaraoan La Union HubPangasinan DC,,0,0,103,101,103,52,26,15,13,0,0,15,13,by land,,,6,NO,103,,101,,,,
+1,OP Pagdaraoan La Union Hub,Pangasinan DC,OP Pagdaraoan La Union HubPangasinan DC,,0,0,103,101,103,52,26,15,13,0,0,15,13,by land,,,6,YES,0,,101,,,,
 1,Camarines Sur DC,OP Ragay Camarines Sur Hub,Camarines Sur DCOP Ragay Camarines Sur Hub,,72,1.3,72,0,73.3,37,19,11,9,1,1,12,10,by land,,,6,NO,1.2999999999999972,,72,,,71.94,70.64
 1,OP Ragay Camarines Sur Hub,Camarines Sur DC,OP Ragay Camarines Sur HubCamarines Sur DC,,72,0,72,0,72,36,18,11,9,0,0,11,9,by land,,,6,NO,1.2999999999999972,,72,,,71.94,71.94
 1,Aparri Hub,Cagayan DC,Aparri HubCagayan DC,,0,0,107,112,107,54,27,16,14,0,0,16,14,by land,,,6,YES,0,,112,,,,
