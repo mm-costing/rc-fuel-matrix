@@ -3801,7 +3801,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Banga Hub,Capiz Roxas Hub,Banga HubCapiz Roxas Hub,,79,0,79,0,79,40,20,12,10,0,0,12,10,by land,,,6,YES,0,,#N/A (Did not find value 'Banga HubCapiz Roxas Hub' in XLOOKUP evaluation.),,,69.3,69.3
 1,Capiz Roxas Hub,Banga Hub,Capiz Roxas HubBanga Hub,,79,0,79,0,79,40,20,12,10,0,0,12,10,by land,,,6,YES,0,,#N/A (Did not find value 'Capiz Roxas HubBanga Hub' in XLOOKUP evaluation.),,,67.8,67.8
 1,Davao Obrero Hub,Davao Dumoy Hub,Davao Obrero HubDavao Dumoy Hub,,0,0,18,15,18,9,5,3,3,0,0,3,3,by land,,,6,YES,0,,15,,,,
-1,Davao Dumoy Hub,Davao Obrero Hub,Davao Dumoy HubDavao Obrero Hub,,0,0,18,0,18,9,5,3,3,0,0,3,3,by land,,,6,YES,0,,#N/A (Did not find value 'Davao Dumoy HubDavao Obrero Hub' in XLOOKUP evaluation.),,,,
+1,Davao Dumoy Hub,Davao Obrero Hub,Davao Dumoy HubDavao Obrero Hub,,0,0,18,0,18,9,5,3,3,0,0,3,3,by land,,,6,YES,0,,15,,,,
 1,La Castellana Hub,OP Guihulngan City Negros Oriental Hub,La Castellana HubOP Guihulngan City Negros Oriental Hub,,0,0,81,81,81,41,21,12,11,0,0,12,11,by land,,,6,YES,0,,47,,,,
 1,OP Guihulngan City Negros Oriental Hub,La Castellana Hub,OP Guihulngan City Negros Oriental HubLa Castellana Hub,,0,0,81,81,81,41,21,12,11,0,0,12,11,by land,,,6,YES,0,,47,,,,
 1,Mansilingan Hub,Valladolid Hub,Mansilingan HubValladolid Hub,,0,0,34,31,34,17,9,5,5,0,0,5,5,by land,,,6,YES,0,,31,,,,
@@ -4403,7 +4403,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,San Juan Leyte Hub,Tanauan Leyte Hub,San Juan Leyte HubTanauan Leyte Hub,,0,0,131,146,131,66,33,19,17,0,0,19,17,by land,,,12,YES,0,,146,,,,
 1,Tanauan Leyte Hub,San Juan Leyte Hub,Tanauan Leyte HubSan Juan Leyte Hub,,0,0,131,146,131,66,33,19,17,0,0,19,17,by land,,,12,YES,0,,146,,,,
 1,Daraga Hub,Ilawod Hub,Daraga HubIlawod Hub,,0,0,2,2,2,1,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
-1,Ilawod Hub,Daraga Hub,Ilawod HubDaraga Hub,,0,0,2,0,2,1,1,1,1,0,0,1,1,by land,,,6,YES,0,,#N/A (Did not find value 'Ilawod HubDaraga Hub' in XLOOKUP evaluation.),,,,
+1,Ilawod Hub,Daraga Hub,Ilawod HubDaraga Hub,,0,0,2,0,2,1,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Ilawod Hub,Donsol Hub,Ilawod HubDonsol Hub,,0,0,54,43,54,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,43,,,,
 1,Donsol Hub,Ilawod Hub,Donsol HubIlawod Hub,,0,0,54,0,54,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,#N/A (Did not find value 'Donsol HubIlawod Hub' in XLOOKUP evaluation.),,,,
 1,Baao Hub,OP Ocampo Camarines Sur Hub,Baao HubOP Ocampo Camarines Sur Hub,,0,0,28,0,28,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,#N/A (Did not find value 'Baao HubOP Ocampo Camarines Sur Hub' in XLOOKUP evaluation.),,,,
