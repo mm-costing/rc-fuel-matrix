@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fuel Matrix - Dry lease</title>
+<title>Fuel Matrix - RC</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&display=swap" rel="stylesheet">
@@ -1017,7 +1017,7 @@ select.locked{opacity:.92;cursor:default}
 </aside>
 <main>
   <div id="tabFuel">
-  <h1>Fuel Matrix <span class="h1tag dry">Dry lease</span></h1>
+  <h1>Fuel Matrix <span class="h1tag dry">RC</span></h1>
   <p class="sub">Enter stops in order.</p>
   <p class="printmeta" id="printMeta"></p>
   <div class="layout">
@@ -1198,7 +1198,7 @@ async function loadLive(){
   setStatus("Could not read the Query data. Reason: "+errs.join(" | "), true);
 }
 
-let lease = "dry";   // this page is locked to Dry lease
+let lease = "dry";   // this page is locked to RC
 let stops = [null, null];
 let texts = ["", ""];
 let rc = [null, null];   // lat/long of each row: [lat,lng] or null
@@ -1565,7 +1565,7 @@ function updateAutoMap(){
 }
 function updateCore(){
   const res=$("result");
-  if(!lease){ res.innerHTML='<p class="empty">Select Wet Lease or Dry Lease first.</p>'; lastSummary=""; matrixKm=0; return; }
+  if(!lease){ res.innerHTML='<p class="empty">Select Wet Lease or RC first.</p>'; lastSummary=""; matrixKm=0; return; }
   const vehicles = lease==="wet" ? WET_V : DRY_V;
   const cls = lease==="wet" ? "wet" : "dry";
   const legs=[];
@@ -1596,7 +1596,7 @@ function updateCore(){
   const rows=vehicles.map((v,x)=>'<tr><td>'+esc(v)+'</td><td class="n">'+fmt(tot[x])+' L</td></tr>').join("");
   html+='<div class="card '+cls+' totalcard" style="margin-top:0">'+
     '<div class="kmrow"><span>Distance ('+found+' leg'+')</span><div><b>'+fmt(km)+'</b><small>km</small></div></div>'+
-    '<table><thead><tr><th>Fleet size</th><th class="n">Allocated diesel ('+(lease==="wet"?"wet lease":"dry lease")+')</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+    '<table><thead><tr><th>Fleet size</th><th class="n">Allocated diesel ('+(lease==="wet"?"wet lease":"RC")+')</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
 
   html+='<div class="actions" style="margin-top:10px"><button type="button" class="btn" id="copy">Copy details</button><button type="button" class="btn" id="pdf">Export to PDF</button><span class="copied" id="copied"></span></div>';
 
@@ -1616,7 +1616,7 @@ function updateCore(){
   html+='</section>';
   res.innerHTML=html;
 
-  const lines=[(lease==="wet"?"Wet lease":"Dry lease")+" - "+legs.map(L=>NAMES[L.a]).concat([NAMES[legs[legs.length-1].b]]).join(" > ")];
+  const lines=[(lease==="wet"?"Wet lease":"RC")+" - "+legs.map(L=>NAMES[L.a]).concat([NAMES[legs[legs.length-1].b]]).join(" > ")];
   lines.push("Distance: "+fmt(km)+" km");
   vehicles.forEach((v,x)=>lines.push(v+": "+fmt(tot[x])+" L"));
   if(missing>0) lines.push("Note: "+missing+" leg(s) have no data and are not included in the total.");
@@ -1642,9 +1642,9 @@ function copySummary(){
 function exportPdf(){
   const names=stops.filter(x=>x!=null).map(i=>NAMES[i]);
   const now=new Date().toLocaleString("en-US",{month:"short",day:"numeric",year:"numeric",hour:"numeric",minute:"2-digit"});
-  $("printMeta").textContent="Lease: "+(lease==="wet"?"Wet lease":"Dry lease")+"  |  Route: "+names.join(" > ")+"  |  Generated: "+now;
+  $("printMeta").textContent="Lease: "+(lease==="wet"?"Wet lease":"RC")+"  |  Route: "+names.join(" > ")+"  |  Generated: "+now;
   const oldTitle=document.title;
-  document.title="Fuel Matrix - "+(lease==="wet"?"Wet lease":"Dry lease")+" - "+(names[0]||"")+" to "+(names[names.length-1]||"");
+  document.title="Fuel Matrix - "+(lease==="wet"?"Wet lease":"RC")+" - "+(names[0]||"")+" to "+(names[names.length-1]||"");
   const restore=()=>{ document.title=oldTitle; window.removeEventListener("afterprint",restore); };
   window.addEventListener("afterprint",restore);
   if(typeof lmap!=="undefined" && lmap) lmap.invalidateSize();
