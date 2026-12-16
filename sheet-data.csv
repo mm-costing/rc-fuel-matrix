@@ -4320,7 +4320,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Balasan Hub,President Roxas Hub,Balasan HubPresident Roxas Hub,,0,0,26,23,26,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,23,,,,
 1,President Roxas Hub,Balasan Hub,President Roxas HubBalasan Hub,,0,0,26,23,26,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,23,,,,
 1,Homestead Bakakeng Hub,Bauko Hub,Homestead Bakakeng HubBauko Hub,,141,38,141,119,179,90,45,21,18,8,7,29,25,by land,,,12,NO,5.800000000000011,,119,,,119.69,81.69
-1,Bauko Hub,Homestead Bakakeng Hub,Bauko HubHomestead Bakakeng Hub,,141,32.2,141,0,173.2,87,44,21,18,7,6,28,24,by land,,,12,NO,5.800000000000011,,#N/A (Did not find value 'Bauko HubHomestead Bakakeng Hub' in XLOOKUP evaluation.),,,119.72,87.52
+1,Bauko Hub,Homestead Bakakeng Hub,Bauko HubHomestead Bakakeng Hub,,141,32.2,141,0,173.2,87,44,21,18,7,6,28,24,by land,,,12,NO,5.800000000000011,,119,,,119.72,87.52
 1,Bacolod DC,Hinoba-an Hub,Bacolod DCHinoba-an Hub,,0,0,195,183,195,98,49,28,25,0,0,28,25,by land,,,12,YES,0,,183,,,,
 1,Hinoba-an Hub,Bacolod DC,Hinoba-an HubBacolod DC,,0,0,195,183,195,98,49,28,25,0,0,28,25,by land,,,12,YES,0,,183,,,,
 1,Bacolod DC,Junob Hub,Bacolod DCJunob Hub,,0,0,216,0,216,108,54,31,27,0,0,31,27,by land,,,12,YES,0,,#N/A (Did not find value 'Bacolod DCJunob Hub' in XLOOKUP evaluation.),,,,
@@ -4349,7 +4349,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Davao Matina Aplaya Hub,Davao Juna Hub,Davao Matina Aplaya HubDavao Juna Hub,,0,0,6,4,6,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
 1,Urdaneta Hub,Narvacan Hub,Urdaneta HubNarvacan Hub,,0,0,197,196,197,99,50,29,25,0,0,29,25,by land,,,12,YES,0,,196,,,,
 1,Narvacan Hub,Urdaneta Hub,Narvacan HubUrdaneta Hub,,0,0,197,0,197,99,50,29,25,0,0,29,25,by land,,,12,YES,0,,#N/A (Did not find value 'Narvacan HubUrdaneta Hub' in XLOOKUP evaluation.),,,,
-1,Buguias Hub,Homestead Bakakeng Hub,Buguias HubHomestead Bakakeng Hub,,87,,87,0,87,44,22,13,11,0,0,13,11,by land,,,6,NO,30.5,,#N/A (Did not find value 'Buguias HubHomestead Bakakeng Hub' in XLOOKUP evaluation.),,,,
+1,Buguias Hub,Homestead Bakakeng Hub,Buguias HubHomestead Bakakeng Hub,,87,,87,0,87,44,22,13,11,0,0,13,11,by land,,,6,NO,30.5,,87,,,,
 1,Kapangan Hub,Homestead Bakakeng Hub,Kapangan HubHomestead Bakakeng Hub,,36,,36,37,36,18,9,6,5,0,0,6,5,by land,,,6,NO,9.899999999999999,,37,,,,
 1,Davao DC,SPX WH PHDVO2,Davao DCSPX WH PHDVO2,,0,0,9,9,9,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,9,,,,
 1,SPX WH PHDVO2,DVO Cache WH1,SPX WH PHDVO2DVO Cache WH1,,0,0,12,9,12,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,9,,,,
