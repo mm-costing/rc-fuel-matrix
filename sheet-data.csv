@@ -4414,7 +4414,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Itogon Hub,Urdaneta Hub,Itogon HubUrdaneta Hub,,0,0,72,0,72,36,18,11,9,0,0,11,9,by land,,,6,YES,0,,#N/A (Did not find value 'Itogon HubUrdaneta Hub' in XLOOKUP evaluation.),,,,
 1,Altavas Hub,Pontevedra Hub,Altavas HubPontevedra Hub,,0,0,55,5,55,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,50,,,,
 1,Pontevedra Hub,Altavas Hub,Pontevedra HubAltavas Hub,,0,0,55,0,55,28,14,8,7,0,0,8,7,by land,,,6,YES,0,,#N/A (Did not find value 'Pontevedra HubAltavas Hub' in XLOOKUP evaluation.),,,,
-,,,,,,,,,0,0,0,0,0,0,0,0,0,,,,6,,,,,,,,
+1,Daraga Hub,Donsol Hub,Daraga HubDonsol Hub,,0,0,45,45,45,23,12,7,6,0,0,7,6,by land,,,6,,,,45,,,,
 ,,,,,,,,,0,0,0,0,0,0,0,0,0,,,,6,,,,,,,,
 ,,,,,,,,,0,0,0,0,0,0,0,0,0,,,,6,,,,,,,,
 ,,,,,,,,,0,0,0,0,0,0,0,0,0,,,,6,,,,,,,,
