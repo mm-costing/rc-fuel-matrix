@@ -3793,7 +3793,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,OP Gandara Western Samar Hub,OP Motiong Western Samar Hub,OP Gandara Western Samar HubOP Motiong Western Samar Hub,,0,0,59,58,59,30,15,9,8,0,0,9,8,by land,,,6,YES,0,,58,,,,
 1,OP Motiong Western Samar Hub,OP Gandara Western Samar Hub,OP Motiong Western Samar HubOP Gandara Western Samar Hub,,0,0,59,0,59,30,15,9,8,0,0,9,8,by land,,,6,YES,0,,58,,,,
 1,Calbayog Hub,OP Gandara Western Samar Hub,Calbayog HubOP Gandara Western Samar Hub,,0,0,29,29,29,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,29,,,,
-1,OP Gandara Western Samar Hub,Calbayog Hub,OP Gandara Western Samar HubCalbayog Hub,,0,0,29,0,29,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,#N/A (Did not find value 'OP Gandara Western Samar HubCalbayog Hub' in XLOOKUP evaluation.),,,,
+1,OP Gandara Western Samar Hub,Calbayog Hub,OP Gandara Western Samar HubCalbayog Hub,,0,0,29,0,29,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,29,,,,
 1,OP Zamboanga City Hub 3,OP Zamboanga City Hub 4,OP Zamboanga City Hub 3OP Zamboanga City Hub 4,,0,0,71,70,71,36,18,11,9,0,0,11,9,by land,,,6,YES,0,,70,,,,
 1,OP Zamboanga City Hub 4,OP Zamboanga City Hub 3,OP Zamboanga City Hub 4OP Zamboanga City Hub 3,,0,0,71,70,71,36,18,11,9,0,0,11,9,by land,,,6,YES,0,,70,,,,
 1,Altavas Hub,Culasi Hub,Altavas HubCulasi Hub,,0,0,125,0,125,63,32,18,16,0,0,18,16,by land,,,12,YES,0,,#N/A (Did not find value 'Altavas HubCulasi Hub' in XLOOKUP evaluation.),,,,
