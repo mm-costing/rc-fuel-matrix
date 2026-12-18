@@ -4244,7 +4244,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Labangon Hub,Cebu Downtown Hub,Labangon HubCebu Downtown Hub,,0,0,5,6,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,6,,,,
 1,Minglanilla Hub,Kimba-Talisay Cebu Hub,Minglanilla HubKimba-Talisay Cebu Hub,,0,0,10,9,10,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,9,,,,
 1,Mandaue DC,PHCEB3,Mandaue DCPHCEB3,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,4,,,,
-1,PHCEB3,Mandaue DC,PHCEB3Mandaue DC,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,#N/A (Did not find value 'PHCEB3Mandaue DC' in XLOOKUP evaluation.),,,,
+1,PHCEB3,Mandaue DC,PHCEB3Mandaue DC,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,SPX WH PHM,Davao DC,SPX WH PHMDavao DC,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
 1,Davao DC,SPX WH PHM,Davao DCSPX WH PHM,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
 1,Davao DC,PHDVO2,Davao DCPHDVO2,,0,0,8,0,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,8,,,,
