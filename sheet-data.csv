@@ -776,8 +776,6 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Carcar Hub,Minglanilla Hub,Carcar HubMinglanilla Hub,,0,0,21,21,21,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,21,,,,
 1,Consolacion Hub,Danao Hub,Consolacion HubDanao Hub,,0,0,19,19,19,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,19,,,,
 1,Danao Hub,Consolacion Hub,Danao HubConsolacion Hub,,0,0,19,19,19,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,19,,,,
-1,Mandaue DC,Bacolod DC ,Mandaue DCBacolod DC ,,0,0,173,0,173,87,44,25,22,0,0,25,22,by land,,,12,YES,0,,#N/A (Did not find value 'Mandaue DCBacolod DC ' in XLOOKUP evaluation.),,,,
-1,Bacolod DC ,Mandaue DC,Bacolod DC Mandaue DC,,0,0,173,0,173,87,44,25,22,0,0,25,22,by land,,,12,YES,0,,,,,,
 1,Iloilo DC ,Mandaue DC,Iloilo DC Mandaue DC,,0,0,215,0,215,108,54,31,27,0,0,31,27,by land,,,12,YES,0,,#N/A (Did not find value 'Iloilo DC Mandaue DC' in XLOOKUP evaluation.),,,,
 1,Mandaue DC,Iloilo DC ,Mandaue DCIloilo DC ,,0,0,215,0,215,108,54,31,27,0,0,31,27,by land,,,12,YES,0,,,,,,
 1,Tacloban DC ,Mandaue DC,Tacloban DC Mandaue DC,,0,0,116,0,116,58,29,17,15,0,0,17,15,by land,,,6,,,,#N/A (Did not find value 'Tacloban DC Mandaue DC' in XLOOKUP evaluation.),,,,
