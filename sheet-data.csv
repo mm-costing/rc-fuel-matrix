@@ -4277,7 +4277,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Cagayan DC,Kalinga Hub,Cagayan DCKalinga Hub,,0,0,69,0,69,35,18,10,9,0,0,10,9,by land,,,6,YES,0,,52,,,,
 1,Kalinga Hub,Cagayan DC,Kalinga HubCagayan DC,,0,0,69,0,69,35,18,10,9,0,0,10,9,by land,,,6,YES,0,,52,,,,
 1,Kalinga Hub,Tabuk-Bulanao Hub,Kalinga HubTabuk-Bulanao Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
-1,Tabuk-Bulanao Hub,Kalinga Hub,Tabuk-Bulanao HubKalinga Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,#N/A (Did not find value 'Tabuk-Bulanao HubKalinga Hub' in XLOOKUP evaluation.),,,,
+1,Tabuk-Bulanao Hub,Kalinga Hub,Tabuk-Bulanao HubKalinga Hub,,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
 1,Minante Cauayan Hub,Gamu Hub,Minante Cauayan HubGamu Hub,,0,0,28,28,28,14,7,5,4,0,0,5,4,by land,,,6,,,,28,,,,
 1,Gamu Hub,Ilagan Hub,Gamu HubIlagan Hub,,0,0,7,7,7,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,Iloilo DC,Pavia Hub,Iloilo DCPavia Hub,,0,0,9,0,9,5,3,2,2,0,0,2,2,by land,,,6,YES,0,,102,,,,
