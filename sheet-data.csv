@@ -4403,7 +4403,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Daraga Hub,Ilawod Hub,Daraga HubIlawod Hub,,0,0,2,2,2,1,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Ilawod Hub,Daraga Hub,Ilawod HubDaraga Hub,,0,0,2,0,2,1,1,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Ilawod Hub,Donsol Hub,Ilawod HubDonsol Hub,,0,0,54,43,54,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,43,,,,
-1,Donsol Hub,Ilawod Hub,Donsol HubIlawod Hub,,0,0,54,0,54,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,#N/A (Did not find value 'Donsol HubIlawod Hub' in XLOOKUP evaluation.),,,,
+1,Donsol Hub,Ilawod Hub,Donsol HubIlawod Hub,,0,0,54,0,54,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,43,,,,
 1,Baao Hub,OP Ocampo Camarines Sur Hub,Baao HubOP Ocampo Camarines Sur Hub,,0,0,28,0,28,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,#N/A (Did not find value 'Baao HubOP Ocampo Camarines Sur Hub' in XLOOKUP evaluation.),,,,
 1,OP Ocampo Camarines Sur Hub,Baao Hub,OP Ocampo Camarines Sur HubBaao Hub,,0,0,28,0,28,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,#N/A (Did not find value 'OP Ocampo Camarines Sur HubBaao Hub' in XLOOKUP evaluation.),,,,
 1,Valladolid Hub,Sipalay Hub,Valladolid HubSipalay Hub,,0,0,142,151,142,71,36,21,18,0,0,21,18,by land,,,12,YES,0,,151,,,,
