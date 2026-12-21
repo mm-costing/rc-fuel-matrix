@@ -1080,8 +1080,8 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Bangued Hub,Ilocos Sur-Santa Maria Hub,Bangued HubIlocos Sur-Santa Maria Hub,,0,0,40,39,40,20,10,6,5,0,0,6,5,by land,,,6,YES,0,,39,,,,
 1,Palawan DC,OP Santa Cruz PPS Hub,Palawan DCOP Santa Cruz PPS Hub,,32,0,32,24,32,16,8,5,4,0,0,6.4,6.4,by land,Palawan DC,,6,YES,0,,24,,,31.7,31.7
 1,OP Santa Cruz PPS Hub,Palawan DC,OP Santa Cruz PPS HubPalawan DC,,32,0,32,24,32,16,8,5,4,0,0,6.4,6.4,by land,Palawan DC,,6,YES,0,,24,,,31.7,31.7
-1,Palawan DC,OP Tanabag PPS Hub,Palawan DCOP Tanabag PPS Hub,,38,0,38,58,38,19,10,6,5,0,0,7.6,7.6,by land,Palawan DC,,6,NO,393,,58,,,38.1,38.1
-1,OP Tanabag PPS Hub,Palawan DC,OP Tanabag PPS HubPalawan DC,,38,393,38,58,431,216,108,6,5,79,66,7.6,7.6,by land,Palawan DC,,12,NO,393,,58,,,38.1,38.1
+1,Palawan DC,OP Tanabag PPS Hub,Palawan DCOP Tanabag PPS Hub,,38,0,38,58,38,19,10,6,5,0,0,7.6,7.6,by land,Palawan DC,,6,YES,0,,58,,,38.1,38.1
+1,OP Tanabag PPS Hub,Palawan DC,OP Tanabag PPS HubPalawan DC,,38,0,38,58,38,19,10,6,5,0,0,7.6,7.6,by land,Palawan DC,,6,YES,0,,58,,,38.1,38.1
 1,OP Santa Cruz PPS Hub,OP Tanabag PPS Hub,OP Santa Cruz PPS HubOP Tanabag PPS Hub,,35,0,35,35,35,18,9,5,5,0,0,5,5,by land,,,6,YES,0,,35,,,64.8,64.8
 1,OP Tanabag PPS Hub,OP Santa Cruz PPS Hub,OP Tanabag PPS HubOP Santa Cruz PPS Hub,,35,0,35,35,35,18,9,5,5,0,0,5,5,by land,,,6,YES,0,,35,,,64.8,64.8
 1,Davao Juna Hub,Davao Ma-a Hub,Davao Juna HubDavao Ma-a Hub,,0,0,5.8,5,5.8,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,5,,,,
