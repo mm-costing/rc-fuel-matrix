@@ -131,7 +131,7 @@ jobs:
           creds.refresh(Request())
 
           sid = os.environ["SPREADSHEET_ID"]
-          rng = urllib.parse.quote("'" + os.environ["SHEET_NAME"] + "'!A:D", safe="")
+          rng = urllib.parse.quote("'" + os.environ["SHEET_NAME"] + "'!B:D", safe="")
           url = f"https://sheets.googleapis.com/v4/spreadsheets/{sid}/values/{rng}"
           r = requests.get(
               url,
@@ -148,8 +148,8 @@ jobs:
           with open("transit-time.csv", "w", newline="", encoding="utf-8") as f:
               w = csv.writer(f)
               for row in rows:
-                  row = list(row) + [""] * (4 - len(row))
-                  w.writerow(row[:4])
+                  row = list(row) + [""] * (3 - len(row))
+                  w.writerow(row[:3])
           print("Saved", len(rows), "transit time rows")
           PY
 
