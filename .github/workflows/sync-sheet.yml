@@ -145,7 +145,7 @@ jobs:
           if len(rows) < 2:
               sys.exit(f"Kaunti lang ang nabasang row ({len(rows)}). Tingnan ang pangalan ng tab: RC Transit Time.")
 
-          with open("transit-time.csv", "w", newline="", encoding="utf-8") as f:
+          with open("rc-transit-time.csv", "w", newline="", encoding="utf-8") as f:
               w = csv.writer(f)
               for row in rows:
                   row = list(row) + [""] * (3 - len(row))
@@ -157,5 +157,5 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add sheet-data.csv coords.csv transit-time.csv
+          git add sheet-data.csv coords.csv rc-transit-time.csv
           git diff --cached --quiet || (git commit -m "Update sheet data" && git push)
