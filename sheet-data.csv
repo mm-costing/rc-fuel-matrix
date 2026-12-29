@@ -4326,7 +4326,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Surigao DC,OP General Luna Surigao Del Norte Hub,Surigao DCOP General Luna Surigao Del Norte Hub,20,0,0,20,83,20,10,5,4,3,0,0,4,3,by sea,,,6,YES,0,,83,,,,
 1,OP General Luna Surigao Del Norte Hub,Surigao DC,OP General Luna Surigao Del Norte HubSurigao DC,20,0,0,20,0,20,10,5,4,3,0,0,4,3,by sea,,,6,YES,0,,83,,,,
 1,OP Dapa Poblacion Hub,OP General Luna Surigao Del Norte Hub,OP Dapa Poblacion HubOP General Luna Surigao Del Norte Hub,16,0,0,16,15,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
-1,OP General Luna Surigao Del Norte Hub,OP Dapa Poblacion Hub,OP General Luna Surigao Del Norte HubOP Dapa Poblacion Hub,16,0,0,16,0,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,#N/A (Did not find value 'OP General Luna Surigao Del Norte HubOP Dapa Poblacion Hub' in XLOOKUP evaluation.),,,,
+1,OP General Luna Surigao Del Norte Hub,OP Dapa Poblacion Hub,OP General Luna Surigao Del Norte HubOP Dapa Poblacion Hub,16,0,0,16,0,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
 1,Isabela DC,Gamu Hub,Isabela DCGamu Hub,44,0,0,44,44,44,22,11,7,6,0,0,7,6,by land,,,6,YES,0,,44,,,,
 1,Gamu Hub,Isabela DC,Gamu HubIsabela DC,44,0,0,44,44,44,22,11,7,6,0,0,7,6,by land,,,6,YES,0,,44,,,,
 1,Sipalay Hub,Hinoba-an Hub,Sipalay HubHinoba-an Hub,20,0,0,20,20,20,10,5,4,3,0,0,4,3,by land,,,6,YES,0,,20,,,,
