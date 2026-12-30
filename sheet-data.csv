@@ -158,7 +158,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Bacolod DC,Hinigaran Hub,Bacolod DCHinigaran Hub,51,0,0,51,51,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,51,,,,
 1,Hinigaran Hub,Binalbagan Hub,Hinigaran HubBinalbagan Hub,4,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
 1,Binalbagan Hub,Himamaylan Hub,Binalbagan HubHimamaylan Hub,38,0,0,38,38,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,38,,,,
-1,Himamaylan Hub,Kabankalan Hub,Himamaylan HubKabankalan Hub,4,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
+1,Himamaylan Hub,Kabankalan Hub,Himamaylan HubKabankalan Hub,13,0,0,13,0,13,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,0,,,,
 1,Kabankalan Hub,Cauayan-Negros Hub,Kabankalan HubCauayan-Negros Hub,23,0,0,23,0,23,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,0,,,,
 1,Cauayan-Negros Hub,Sipalay Hub,Cauayan-Negros HubSipalay Hub,55,57,2,55,80,57,29,15,8,7,1,1,9,8,by land,,,6,YES,0,,80,,,57.06,55.26
 1,Sipalay Hub,Bayawan Hub,Sipalay HubBayawan Hub,77,79,2,77,78,79,40,20,11,10,1,1,12,11,by land,,,6,YES,0,,78,,,78.79,76.79
@@ -167,12 +167,12 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Bayawan Hub,Sipalay Hub,Bayawan HubSipalay Hub,76,79,3,76,78,79,40,20,11,10,1,1,12,11,by land,,,6,YES,0,,78,,,78.82,75.62
 1,Sipalay Hub,Cauayan-Negros Hub,Sipalay HubCauayan-Negros Hub,57,57,0,57,80,57,29,15,9,8,0,0,9,8,by land,,,6,YES,0,,80,,,57.06,57.06
 1,Cauayan-Negros Hub,Kabankalan Hub,Cauayan-Negros HubKabankalan Hub,23,0,0,23,0,23,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,0,,,,
-1,Kabankalan Hub,Himamaylan Hub,Kabankalan HubHimamaylan Hub,4,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
+1,Kabankalan Hub,Himamaylan Hub,Kabankalan HubHimamaylan Hub,13,0,0,13,0,13,7,4,3,2,0,0,3,2,by land,,,6,YES,0,,0,,,,
 1,Himamaylan Hub,Binalbagan Hub,Himamaylan HubBinalbagan Hub,38,0,0,38,38,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,38,,,,
 1,Binalbagan Hub,Hinigaran Hub,Binalbagan HubHinigaran Hub,4,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
 1,Hinigaran Hub,Bacolod DC,Hinigaran HubBacolod DC,51,0,0,51,51,51,26,13,8,7,0,0,8,7,by land,,,6,YES,0,,51,,,,
 1,Bacolod DC,Bais Hub,Bacolod DCBais Hub,165,169,4,165,169,169,85,43,24,21,1,1,25,22,by land,,,12,YES,0,,169,,,177.34,171.54
-1,Bais Hub,Tanjay Hub,Bais HubTanjay Hub,4,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,0,,,,
+1,Bais Hub,Tanjay Hub,Bais HubTanjay Hub,16,0,0,16,0,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,0,,,,
 1,Tanjay Hub,Sibulan Hub,Tanjay HubSibulan Hub,41,0,0,41,41,41,21,11,6,6,0,0,6,6,by land,,,6,YES,0,,41,,,,
 1,Sibulan Hub,Taclobo-DGT Hub,Sibulan HubTaclobo-DGT Hub,8,0,0,8,6,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,6,,,,
 1,Taclobo-DGT Hub,Dumaguete Hub,Taclobo-DGT HubDumaguete Hub,5,0,0,5,3,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
@@ -181,7 +181,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Dumaguete Hub,Taclobo-DGT Hub,Dumaguete HubTaclobo-DGT Hub,5,0,0,5,2,5,3,2,1,1,0,0,1,1,by land,,,6,YES,0,,2,,,,
 1,Taclobo-DGT Hub,Sibulan Hub,Taclobo-DGT HubSibulan Hub,8,0,0,8,6,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,6,,,,
 1,Sibulan Hub,Tanjay Hub,Sibulan HubTanjay Hub,41,0,0,41,41,41,21,11,6,6,0,0,6,6,by land,,,6,YES,0,,41,,,,
-1,Tanjay Hub,Bais Hub,Tanjay HubBais Hub,4,0,0,4,0,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,15,,,,
+1,Tanjay Hub,Bais Hub,Tanjay HubBais Hub,16,0,0,16,0,16,8,4,3,2,0,0,3,2,by land,,,6,YES,0,,15,,,,
 1,Bais Hub,Bacolod DC,Bais HubBacolod DC,160,169,9,160,169,169,85,43,23,20,2,2,25,22,by land,,,12,YES,0,,169,,,169.16,160.36
 1,Bacolod DC,Siquijor Hub,Bacolod DCSiquijor Hub,237,241,4,237,241,241,121,61,34,30,1,1,35,31,by land,,,12,YES,0,,241,,,264.92,259.12
 1,Siquijor Hub,Bacolod DC,Siquijor HubBacolod DC,232,241,9,232,241,241,121,61,34,29,2,2,36,31,by land,,,12,YES,0,,241,,,256.18,247.68
@@ -810,7 +810,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Mactan Hub,Cordova Hub,Mactan HubCordova Hub,8,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,8,,,,
 1,Bohol DC,Ubay Hub,Bohol DCUbay Hub,4,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,Ubay Hub,TALIBON Hub,Ubay HubTALIBON Hub,25,0,0,25,23,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,23,,,,
-1,TALIBON Hub,Ubay Hub,TALIBON HubUbay Hub,25,0,0,25,23,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,23,,,,
+1,Talibon Hub,Ubay Hub,Talibon HubUbay Hub,25,0,0,25,23,25,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,23,,,,
 1,Ubay Hub,Bohol DC,Ubay HubBohol DC,4,0,0,4,3,4,2,1,1,1,0,0,1,1,by land,,,6,YES,0,,3,,,,
 1,Ubay Hub,Guindulman Hub,Ubay HubGuindulman Hub,38,0,0,38,38,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,38,,,,
 1,Guindulman Hub,Ubay Hub,Guindulman HubUbay Hub,38,0,0,38,38,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,38,,,,
@@ -4459,8 +4459,8 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Irisan Extension Hub,Itogon Hub,Irisan Extension HubItogon Hub,11,0,0,11,0,11,6,3,2,2,0,0,2,2,by land,,,6,YES,0,,#N/A (Did not find value 'Irisan Extension HubItogon Hub' in XLOOKUP evaluation.),,,,
 1,Irisan Extension Hub,Kapangan Hub,Irisan Extension HubKapangan Hub,38,0,0,38,39,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,39,,,,
 1,Kapangan Hub,Irisan Extension Hub,Kapangan HubIrisan Extension Hub,38,0,0,38,38,38,19,10,6,5,0,0,6,5,by land,,,6,YES,0,,38,,,,
-,,,,,,,,,0,0,0,0,0,0,0,0,0,,,,6,,,,,,,,
-,,,,,,,,,0,0,0,0,0,0,0,0,0,,,,6,,,,,,,,
+1,Naga Hub,Baao Hub,Naga HubBaao Hub,34,0,0,34,40,34,17,9,5,5,0,0,5,5,by land,,,6,,,,40,,,,
+1,Ilawod Hub,Camalig Hub,Ilawod HubCamalig Hub,8,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,,,,8,,,,
 ,,,,,,,,,0,0,0,0,0,0,0,0,0,,,,6,,,,,,,,
 ,,,,,,,,,0,0,0,0,0,0,0,0,0,,,,6,,,,,,,,
 ,,,,,,,,,0,0,0,0,0,0,0,0,0,,,,6,,,,,,,,
