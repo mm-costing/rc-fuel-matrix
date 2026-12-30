@@ -2535,7 +2535,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Culasi Hub,San Jose Antique Hub,Culasi HubSan Jose Antique Hub,90,0,0,90,85,90,45,23,13,12,0,0,13,12,by land,,,6,YES,0,,85,,,,
 1,Danao Hub,Banilad Hub,Danao HubBanilad Hub,26,0,0,26,,26,13,7,5,4,0,0,5,4,by land,,,6,YES,0,,#N/A (Did not find value 'Danao HubBanilad Hub' in XLOOKUP evaluation.),,,,
 1,Danao Hub,Calbayog DC,Danao HubCalbayog DC,128,0,0,128,218,128,64,32,19,16,0,0,19,16,by land,,,12,,,,218,,,,
-1,Danao Hub,Canjulao Hub,Danao HubCanjulao Hub,28,0,0,28,,28,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,#N/A (Did not find value 'Danao HubCanjulao Hub' in XLOOKUP evaluation.),,,,
+1,Danao Hub,Canjulao Hub,Danao HubCanjulao Hub,28,0,0,28,,28,14,7,5,4,0,0,5,4,by land,,,6,YES,0,,28,,,,
 1,Danao Hub,Liliw Hub,Danao HubLiliw Hub,513,0,0,513,660,513,257,129,74,65,0,0,74,65,by land,,,12,,,,660,,,,
 1,Danao Hub,Mactan Hub,Danao HubMactan Hub,30,0,0,30,,30,15,8,5,4,0,0,5,4,by land,,,6,YES,0,,#N/A (Did not find value 'Danao HubMactan Hub' in XLOOKUP evaluation.),,,,
 1,Danao Hub,Mandaue Hub,Danao HubMandaue Hub,23,0,0,23,23,23,12,6,4,3,0,0,4,3,by land,,,6,YES,0,,23,,,,
