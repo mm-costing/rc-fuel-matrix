@@ -1973,7 +1973,7 @@ KM Distance",Final KM,10WH liters,6WF liters,6WH liters,4WH liters,Mountainous 6
 1,Davao Dumoy Hub,Digos Aurora Hub,Davao Dumoy HubDigos Aurora Hub,45,0,0,45,42,45,23,12,7,6,0,0,7,6,by land,,,6,,,,42,,,,
 1,Sipocot Hub,Taft-Daet Hub,Sipocot HubTaft-Daet Hub,53,0,0,53,53,53,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,53,,,,
 1,Tigaon Hub,Pili Hub,Tigaon HubPili Hub,31,0,0,31,31,31,16,8,5,4,0,0,5,4,by land,,,6,YES,0,,31,,,,
-1,Taft-Daet Hub,Sipocot Hub,Taft-Daet HubSipocot Hub,53,0,0,53,,53,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,#N/A (Did not find value 'Taft-Daet HubSipocot Hub' in XLOOKUP evaluation.),,,,
+1,Taft-Daet Hub,Sipocot Hub,Taft-Daet HubSipocot Hub,53,0,0,53,,53,27,14,8,7,0,0,8,7,by land,,,6,YES,0,,53,,,,
 1,Dumaguete Hub,Sibulan Hub,Dumaguete HubSibulan Hub,8,0,0,8,7,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,7,,,,
 1,Sibulan Hub,Dumaguete Hub,Sibulan HubDumaguete Hub,8,0,0,8,8,8,4,2,2,1,0,0,2,1,by land,,,6,YES,0,,8,,,,
 1,Hinigaran Hub,Valladolid Hub,Hinigaran HubValladolid Hub,21,0,0,21,34,21,11,6,4,3,0,0,4,3,by land,,,6,YES,0,,34,,,,
